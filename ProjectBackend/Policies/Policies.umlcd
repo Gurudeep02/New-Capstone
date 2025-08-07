@@ -1,0 +1,1167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.yattasolutions.uml.diagrams.classifier:ClassDiagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.yattasolutions.uml.diagrams.classifier="http://ns.yatta-solutions.com/umllab/diagrams/classifier/1.1.0" xmi:id="_ncTsQHLeEfC2SqGceb3MGw">
+  <modelElement href="Policies.uml#_nYIW4HLeEfC2SqGceb3MGw"/>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nsuG0HLeEfC2SqGceb3MGw" sourceAnchor="489.0,91.0" targetAnchor="0.0,97.0" target="_ns2CoHLeEfC2SqGceb3MGw" source="_nsuG2XLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnhdwHLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nsuG0XLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnhdwnLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nsuG0nLeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWSoQ3LeEfC2SqGceb3MGw" position="-17.0,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_nsuG03LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnhdwXLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWSoQnLeEfC2SqGceb3MGw" position="1.0,41.0"/>
+      <visibility xmi:id="_nsuG1HLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsuG1XLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nsuG1nLeEfC2SqGceb3MGw" aggregationKind="NONE" name="policyService" navigable="true">
+      <modelElement href="Policies.uml#_nnaJAHLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWSoRHLeEfC2SqGceb3MGw" position="-64.0,-51.0"/>
+      <visibility xmi:id="_nsuG13LeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_nsuG2HLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nsv8AHLeEfC2SqGceb3MGw" sourceAnchor="99.0,216.0" targetAnchor="71.0,115.0" target="_nsxxMHLeEfC2SqGceb3MGw" source="_nswjNHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnhdw3LeEfC2SqGceb3MGw"/>
+    <bendpoints xmi:id="_TelkJHLfEfC2SqGceb3MGw" sourceY="149" targetX="409" targetY="108"/>
+    <bendpoints xmi:id="_TelkJXLfEfC2SqGceb3MGw" sourceX="-409" sourceY="149" targetY="108"/>
+    <stereotypes xmi:id="_nsv8AXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnhdxXLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nsv8AnLeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWTPUXLeEfC2SqGceb3MGw" position="66.81818181818176,2.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_nsv8A3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnhdxHLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWTPUHLeEfC2SqGceb3MGw" position="-16.0,59.0"/>
+      <visibility xmi:id="_nsv8BHLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsv8BXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nsv8BnLeEfC2SqGceb3MGw" aggregationKind="NONE" name="coverage" navigable="true">
+      <modelElement href="Policies.uml#_nnawF3LeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWTPUnLeEfC2SqGceb3MGw" position="1.0,18.0"/>
+      <visibility xmi:id="_nsv8B3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsv8CHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nsv8CXLeEfC2SqGceb3MGw" sourceAnchor="0.0,195.0" targetAnchor="198.0,127.0" target="_nsy_UHLeEfC2SqGceb3MGw" source="_nswjNHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnhdxnLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nsv8CnLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnhdyHLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nsv8C3LeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWT2YHLeEfC2SqGceb3MGw" position="-11.0,17.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_nsv8DHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnhdx3LeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWTPU3LeEfC2SqGceb3MGw" position="-24.0,-51.0"/>
+      <visibility xmi:id="_nsv8DXLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsv8DnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nsv8D3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="packages" navigable="true">
+      <modelElement href="Policies.uml#_nnawGHLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWT2YXLeEfC2SqGceb3MGw" position="-18.0,41.0"/>
+      <visibility xmi:id="_nsv8EHLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsv8EXLeEfC2SqGceb3MGw" label="1..*" max="-1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nswjEHLeEfC2SqGceb3MGw" source="_nswjNHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnhdyXLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nswjEXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nniE0HLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nswjEnLeEfC2SqGceb3MGw" text=""/>
+    <sourceRole xmi:id="_nswjE3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnhdynLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjFHLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nswjFXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nswjFnLeEfC2SqGceb3MGw" aggregationKind="NONE" name="validFrom" navigable="true">
+      <modelElement href="Policies.uml#_nnbXIHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjF3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjGHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nswjGXLeEfC2SqGceb3MGw" source="_nswjNHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nniE0XLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nswjGnLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nniE03LeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nswjG3LeEfC2SqGceb3MGw" text=""/>
+    <sourceRole xmi:id="_nswjHHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nniE0nLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjHXLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nswjHnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nswjH3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="validTo" navigable="true">
+      <modelElement href="Policies.uml#_nnbXIXLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjIHLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjIXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nswjInLeEfC2SqGceb3MGw" source="_nswjNHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nniE1HLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nswjI3LeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nniE1nLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nswjJHLeEfC2SqGceb3MGw" text=""/>
+    <sourceRole xmi:id="_nswjJXLeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nniE1XLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjJnLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nswjJ3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nswjKHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="createdAt" navigable="true">
+      <modelElement href="Policies.uml#_nnbXI3LeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjKXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjKnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nswjK3LeEfC2SqGceb3MGw" source="_nswjNHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nniE13LeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nswjLHLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nniE2XLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nswjLXLeEfC2SqGceb3MGw" text=""/>
+    <sourceRole xmi:id="_nswjLnLeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nniE2HLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjL3LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nswjMHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nswjMXLeEfC2SqGceb3MGw" aggregationKind="NONE" name="updatedAt" navigable="true">
+      <modelElement href="Policies.uml#_nnbXJHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjMnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjM3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nsyYQHLeEfC2SqGceb3MGw" source="_nsy_UHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nniE3XLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nsyYRXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nniE33LeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nsyYQnLeEfC2SqGceb3MGw" text=""/>
+    <sourceRole xmi:id="_nsyYQ3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nniE3nLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsyYS3LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsyYSnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nsyYRHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="createdAt" navigable="true">
+      <modelElement href="Policies.uml#_nnclQ3LeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsyYTXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsyYTHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nsyYQXLeEfC2SqGceb3MGw" source="_nsy_UHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nniE4HLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nsyYSXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nniE4nLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nsyYRnLeEfC2SqGceb3MGw" text=""/>
+    <sourceRole xmi:id="_nsyYR3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nniE4XLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsyYT3LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsyYTnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nsyYSHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="updatedAt" navigable="true">
+      <modelElement href="Policies.uml#_nnclRHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsyYUXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsyYUHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_nsyYUnLeEfC2SqGceb3MGw" sourceAnchor="0.0,15.0" targetAnchor="154.0,141.0" target="_nszmYHLeEfC2SqGceb3MGw" source="_nsy_UHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nniE2nLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_nsyYU3LeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nniE3HLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_nsyYVHLeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWUdcHLeEfC2SqGceb3MGw" position="-13.0,-36.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_nsyYVXLeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nniE23LeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWT2YnLeEfC2SqGceb3MGw" position="-16.0,-90.0"/>
+      <visibility xmi:id="_nsyYVnLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsyYV3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_nsyYWHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="pricing" navigable="true">
+      <modelElement href="Policies.uml#_nnb-NXLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWUdcXLeEfC2SqGceb3MGw" position="-23.0,17.0"/>
+      <visibility xmi:id="_nsyYWXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsyYWnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ns00gHLeEfC2SqGceb3MGw" sourceAnchor="0.0,127.0" targetAnchor="107.0,62.0" target="_ns00inLeEfC2SqGceb3MGw" source="_ns2CoHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nniE43LeEfC2SqGceb3MGw"/>
+    <bendpoints xmi:id="_Tek9EHLfEfC2SqGceb3MGw" sourceX="-18" targetX="84" targetY="-170"/>
+    <bendpoints xmi:id="_Tek9EXLfEfC2SqGceb3MGw" sourceX="-30" sourceY="170" targetX="72"/>
+    <stereotypes xmi:id="_ns00hHLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnir4HLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ns00gXLeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWUdc3LeEfC2SqGceb3MGw" position="-37.0,25.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_ns00gnLeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nniE5HLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWUdcnLeEfC2SqGceb3MGw" position="-17.0,2.0"/>
+      <visibility xmi:id="_ns00hnLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns00hXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ns00g3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="policyRepository" navigable="true">
+      <modelElement href="Policies.uml#_nndMU3LeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWUddHLeEfC2SqGceb3MGw" position="-9.0,7.0"/>
+      <stereotypes xmi:id="_ns00iXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nndMVHLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns00iHLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns00h3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ns4e4HLeEfC2SqGceb3MGw" sourceAnchor="13.0,0.0" targetAnchor="241.0,197.0" target="_ns2CoHLeEfC2SqGceb3MGw" source="_ns8JSXLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnir5HLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_ns7iMXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnir5nLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ns67IXLeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWVEgXLeEfC2SqGceb3MGw" position="7.0,-15.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_ns67InLeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnir5XLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWVEgHLeEfC2SqGceb3MGw" position="-17.0,-52.0"/>
+      <visibility xmi:id="_ns7iP3LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns7iPnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ns7iMHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="policyService" navigable="true">
+      <modelElement href="Policies.uml#_nndzY3LeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWVEgnLeEfC2SqGceb3MGw" position="-124.0,1.0"/>
+      <visibility xmi:id="_ns7iQXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns7iQHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ns4e4XLeEfC2SqGceb3MGw" sourceAnchor="0.0,140.0" targetAnchor="198.0,107.0" target="_nswjNHLeEfC2SqGceb3MGw" source="_ns8JSXLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnir53LeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_ns7iNXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnir6XLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ns7iMnLeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWVrkXLeEfC2SqGceb3MGw" position="-18.0,7.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_ns7iM3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnir6HLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWVrkHLeEfC2SqGceb3MGw" position="-17.0,-51.0"/>
+      <visibility xmi:id="_ns7iRHLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns7iQ3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ns7iNHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="testPolicy" navigable="true">
+      <modelElement href="Policies.uml#_nndzZnLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWVrknLeEfC2SqGceb3MGw" position="-23.0,41.0"/>
+      <visibility xmi:id="_ns7iRnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns7iRXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ns6UEHLeEfC2SqGceb3MGw" sourceAnchor="153.0,384.0" targetAnchor="98.0,255.0" target="_nsy_UHLeEfC2SqGceb3MGw" source="_ns8JSXLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnir6nLeEfC2SqGceb3MGw"/>
+    <bendpoints xmi:id="_TelkIHLfEfC2SqGceb3MGw" sourceY="184" targetX="498" targetY="212"/>
+    <bendpoints xmi:id="_TelkIXLfEfC2SqGceb3MGw" sourceX="-498" sourceY="191" targetY="219"/>
+    <stereotypes xmi:id="_ns7iOXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnir7HLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ns7iNnLeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWW5sHLeEfC2SqGceb3MGw" position="0.0,-21.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_ns7iN3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnir63LeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWWSoHLeEfC2SqGceb3MGw" position="-17.0,36.0"/>
+      <visibility xmi:id="_ns7iSHLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns7iR3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ns7iOHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="testPackage1" navigable="true">
+      <modelElement href="Policies.uml#_nndzZ3LeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWW5sXLeEfC2SqGceb3MGw" position="2.0,33.999999999999886"/>
+      <visibility xmi:id="_ns7iSnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns7iSXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ns67IHLeEfC2SqGceb3MGw" sourceAnchor="183.0,384.0" targetAnchor="68.0,255.0" target="_nsy_UHLeEfC2SqGceb3MGw" source="_ns8JSXLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnir7XLeEfC2SqGceb3MGw"/>
+    <bendpoints xmi:id="_TelkInLfEfC2SqGceb3MGw" sourceY="214" targetX="558" targetY="242"/>
+    <bendpoints xmi:id="_TelkI3LfEfC2SqGceb3MGw" sourceX="-558" sourceY="221" targetY="249"/>
+    <stereotypes xmi:id="_ns7iPXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnir73LeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ns7iOnLeEfC2SqGceb3MGw" text="">
+      <visualProperties xmi:id="_oWW5s3LeEfC2SqGceb3MGw" position="-42.0,-21.0"/>
+    </nameVisual>
+    <sourceRole xmi:id="_ns7iO3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnir7nLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWW5snLeEfC2SqGceb3MGw" position="-17.0,35.0"/>
+      <visibility xmi:id="_ns7iTHLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns7iS3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ns7iPHLeEfC2SqGceb3MGw" aggregationKind="NONE" name="testPackage2" navigable="true">
+      <modelElement href="Policies.uml#_nndzaHLeEfC2SqGceb3MGw"/>
+      <visualProperties xmi:id="_oWW5tHLeEfC2SqGceb3MGw" position="-85.99999999999989,34.0"/>
+      <visibility xmi:id="_ns7iTnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns7iTXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <edges xsi:type="com.yattasolutions.uml.diagrams.classifier:AssociationVisual" xmi:id="_ns8JQHLeEfC2SqGceb3MGw" source="_ns8JSXLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nnir4XLeEfC2SqGceb3MGw"/>
+    <stereotypes xmi:id="_ns8JQXLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnir43LeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <nameVisual xmi:id="_ns8JQnLeEfC2SqGceb3MGw" text=""/>
+    <sourceRole xmi:id="_ns8JQ3LeEfC2SqGceb3MGw" aggregationKind="NONE" name="">
+      <modelElement href="Policies.uml#_nnir4nLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_ns8JRHLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns8JRXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </sourceRole>
+    <targetRole xmi:id="_ns8JRnLeEfC2SqGceb3MGw" aggregationKind="NONE" name="mockMvc" navigable="true">
+      <modelElement href="Policies.uml#_nndzYHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_ns8JR3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns8JSHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </targetRole>
+  </edges>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_ns2CoHLeEfC2SqGceb3MGw" name="PolicyService" associationsIn="_nsuG0HLeEfC2SqGceb3MGw _ns4e4HLeEfC2SqGceb3MGw" associationsOut="_ns00gHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nlxxVHLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_ns2CoXLeEfC2SqGceb3MGw" position="1089.0,251.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_ns2ConLeEfC2SqGceb3MGw" name="LegacyStyledElement">
+      <modelElement href="Policies.uml#_nly_cHLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_ns2Co3LeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nl0NmnLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_ns2CpHLeEfC2SqGceb3MGw" label="+"/>
+    <attributes xmi:id="_ns2CpXLeEfC2SqGceb3MGw" name="policyRepository">
+      <modelElement href="Policies.uml#_nndMU3LeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_ns2CpnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns2Cp3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_ns2CqHLeEfC2SqGceb3MGw" name="PolicyRepository">
+        <modelElement href="Policies.uml#_nlxxUHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_ns2CqXLeEfC2SqGceb3MGw" name="getAllPolicies">
+      <modelElement href="Policies.uml#_nlzmgHLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns2CqnLeEfC2SqGceb3MGw" name="StyledElement">
+        <modelElement href="Policies.uml#_nlzmg3LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns2Cq3LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns2CrHLeEfC2SqGceb3MGw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_ns2CrXLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nlzmgXLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_ns2CrnLeEfC2SqGceb3MGw" name="Policy">
+          <modelElement href="Policies.uml#_nluuAHLeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_ns2Cr3LeEfC2SqGceb3MGw" name="getPolicyById">
+      <modelElement href="Policies.uml#_nlzmhHLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns2CsHLeEfC2SqGceb3MGw" name="Generics">
+        <modelElement href="Policies.uml#_nlzmhnLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_ns2CsXLeEfC2SqGceb3MGw" name="StyledElement">
+        <modelElement href="Policies.uml#_nlzmh3LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns2CsnLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns2Cs3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ns2CtHLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnY64nLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_ns2CtXLeEfC2SqGceb3MGw" name="Optional">
+          <modelElement href="Policies.uml#_nnN7w3LeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ns2CtnLeEfC2SqGceb3MGw" name="policyId">
+        <modelElement href="Policies.uml#_nlzmhXLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_ns2Ct3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_ns2CuHLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ns2CuXLeEfC2SqGceb3MGw" name="getPackagesByEligibility">
+      <modelElement href="Policies.uml#_nlzmiHLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns2CunLeEfC2SqGceb3MGw" name="StyledElement">
+        <modelElement href="Policies.uml#_nlzmjXLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns2Cu3LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns2CvHLeEfC2SqGceb3MGw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_ns2CvXLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nlzmi3LeEfC2SqGceb3MGw"/>
+        <type xmi:id="_ns2CvnLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+          <modelElement href="Policies.uml#_nnTbUnLeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ns2Cv3LeEfC2SqGceb3MGw" name="policyId">
+        <modelElement href="Policies.uml#_nlzmiXLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_ns2CwHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_ns2CwXLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_ns2CwnLeEfC2SqGceb3MGw" name="eligibility">
+        <modelElement href="Policies.uml#_nlzminLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_ns2Cw3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_ns2CxHLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ns2CxXLeEfC2SqGceb3MGw" name="getPackagesByEligible">
+      <modelElement href="Policies.uml#_nlzmjnLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns2CxnLeEfC2SqGceb3MGw" name="StyledElement">
+        <modelElement href="Policies.uml#_nlzmknLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns2Cx3LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns2CyHLeEfC2SqGceb3MGw" label="1..*" max="-1" min="1"/>
+      <outParameters xmi:id="_ns2CyXLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nlzmkHLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_ns2CynLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+          <modelElement href="Policies.uml#_nnTbUnLeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ns2Cy3LeEfC2SqGceb3MGw" name="eligibility">
+        <modelElement href="Policies.uml#_nlzmj3LeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_ns2CzHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_ns2CzXLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ns2CznLeEfC2SqGceb3MGw" name="getPolicyByPackageId">
+      <modelElement href="Policies.uml#_nl0NkHLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns2Cz3LeEfC2SqGceb3MGw" name="StyledElement">
+        <modelElement href="Policies.uml#_nl0NknLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns2C0HLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns2C0XLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ns2C0nLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnTbVHLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_ns2C03LeEfC2SqGceb3MGw" name="Policy">
+          <modelElement href="Policies.uml#_nluuAHLeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ns2C1HLeEfC2SqGceb3MGw" name="packageId">
+        <modelElement href="Policies.uml#_nl0NkXLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_ns2C1XLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_ns2C1nLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ns2C13LeEfC2SqGceb3MGw" name="getPackageByPolicyId">
+      <modelElement href="Policies.uml#_nl0Nk3LeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns2C2HLeEfC2SqGceb3MGw" name="StyledElement">
+        <modelElement href="Policies.uml#_nl0NlnLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns2C2XLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns2C2nLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ns2C23LeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnTbVXLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_ns2C3HLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+          <modelElement href="Policies.uml#_nnTbUnLeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ns2C3XLeEfC2SqGceb3MGw" name="packageId">
+        <modelElement href="Policies.uml#_nl0NlHLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_ns2C3nLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_ns2C33LeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_ns2C4HLeEfC2SqGceb3MGw" name="policyId">
+        <modelElement href="Policies.uml#_nl0NlXLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_ns2C4XLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_ns2C4nLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_ns2C43LeEfC2SqGceb3MGw" name="getPackageById">
+      <modelElement href="Policies.uml#_nl0Nl3LeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns2C5HLeEfC2SqGceb3MGw" name="StyledElement">
+        <modelElement href="Policies.uml#_nl0NmXLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns2C5XLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_ns2C5nLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_ns2C53LeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnTbVnLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_ns2C6HLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+          <modelElement href="Policies.uml#_nnTbUnLeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_ns2C6XLeEfC2SqGceb3MGw" name="packageId">
+        <modelElement href="Policies.uml#_nl0NmHLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_ns2C6nLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_ns2C63LeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_ns8JSXLeEfC2SqGceb3MGw" name="PoliciesApplicationTests" associationsOut="_ns4e4HLeEfC2SqGceb3MGw _ns4e4XLeEfC2SqGceb3MGw _ns6UEHLeEfC2SqGceb3MGw _ns67IHLeEfC2SqGceb3MGw _ns8JQHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nl0NnHLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_ns8JSnLeEfC2SqGceb3MGw" position="1317.0,500.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_ns8JS3LeEfC2SqGceb3MGw" name="LegacyStyledElement">
+      <modelElement href="Policies.uml#_nl00o3LeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_ns8JTHLeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nl338nLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_ns8JTXLeEfC2SqGceb3MGw" label="~"/>
+    <attributes xmi:id="_ns8JTnLeEfC2SqGceb3MGw" name="mockMvc">
+      <modelElement href="Policies.uml#_nndzYHLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JT3LeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nndzYXLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JUHLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns8JUXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_ns8JUnLeEfC2SqGceb3MGw" name="MockMvc">
+        <modelElement href="Policies.uml#_nnUpfHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_ns8JU3LeEfC2SqGceb3MGw" name="policyService">
+      <modelElement href="Policies.uml#_nndzY3LeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JVHLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nndzZHLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JVXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns8JVnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_ns8JV3LeEfC2SqGceb3MGw" name="PolicyService">
+        <modelElement href="Policies.uml#_nlxxVHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_ns8JWHLeEfC2SqGceb3MGw" name="testPolicy">
+      <modelElement href="Policies.uml#_nndzZnLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_ns8JWXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns8JWnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_ns8JW3LeEfC2SqGceb3MGw" name="Policy">
+        <modelElement href="Policies.uml#_nluuAHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_ns8JXHLeEfC2SqGceb3MGw" name="testPackage1">
+      <modelElement href="Policies.uml#_nndzZ3LeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_ns8JXXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns8JXnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_ns8JX3LeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+        <modelElement href="Policies.uml#_nlvVFXLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_ns8JYHLeEfC2SqGceb3MGw" name="testPackage2">
+      <modelElement href="Policies.uml#_nndzaHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_ns8JYXLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_ns8JYnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_ns8JY3LeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+        <modelElement href="Policies.uml#_nlvVFXLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_ns8JZHLeEfC2SqGceb3MGw" name="setUp">
+      <modelElement href="Policies.uml#_nl1bsHLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JZXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl2CwHLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JZnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8JZ3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JaHLeEfC2SqGceb3MGw" name="testGetPolicyById_Found">
+      <modelElement href="Policies.uml#_nl2CwnLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JaXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl2Cw3LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JanLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Ja3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JbHLeEfC2SqGceb3MGw" name="testGetPolicyById_NotFound">
+      <modelElement href="Policies.uml#_nl2CxXLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JbXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl2CxnLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JbnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jb3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JcHLeEfC2SqGceb3MGw" name="testFetchAllPolicies_Found">
+      <modelElement href="Policies.uml#_nl2p0XLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JcXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl2p0nLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JcnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jc3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JdHLeEfC2SqGceb3MGw" name="testFetchAllPolicies_NotFound">
+      <modelElement href="Policies.uml#_nl2p1HLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JdXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl2p1XLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JdnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jd3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JeHLeEfC2SqGceb3MGw" name="testGetPackagesByEligibility_MatchFound">
+      <modelElement href="Policies.uml#_nl2p13LeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JeXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl2p2HLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JenLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Je3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JfHLeEfC2SqGceb3MGw" name="testGetPackagesByEligibility_NoMatch">
+      <modelElement href="Policies.uml#_nl2p2nLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JfXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl2p23LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JfnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jf3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JgHLeEfC2SqGceb3MGw" name="testGetPackagesByEligible_MatchFound">
+      <modelElement href="Policies.uml#_nl2p3XLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JgXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl2p3nLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JgnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jg3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JhHLeEfC2SqGceb3MGw" name="testGetPackagesByEligible_NoMatch">
+      <modelElement href="Policies.uml#_nl2p4HLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JhXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl3Q4HLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JhnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jh3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JiHLeEfC2SqGceb3MGw" name="testGetPolicyByPackageId_Found">
+      <modelElement href="Policies.uml#_nl3Q4nLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JiXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl3Q43LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JinLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Ji3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JjHLeEfC2SqGceb3MGw" name="testGetPolicyByPackageId_NotFound">
+      <modelElement href="Policies.uml#_nl3Q5XLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JjXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl3Q5nLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JjnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jj3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JkHLeEfC2SqGceb3MGw" name="testGetPackageByPolicyId_Found">
+      <modelElement href="Policies.uml#_nl3Q6HLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JkXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl3Q6XLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JknLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jk3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JlHLeEfC2SqGceb3MGw" name="testGetPackageByPolicyId_NotFound">
+      <modelElement href="Policies.uml#_nl3Q63LeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JlXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl3Q7HLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JlnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jl3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JmHLeEfC2SqGceb3MGw" name="testGetPackageById_Found">
+      <modelElement href="Policies.uml#_nl3Q7nLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JmXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl3Q73LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JmnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jm3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+    <operations xmi:id="_ns8JnHLeEfC2SqGceb3MGw" name="testGetPackageById_NotFound">
+      <modelElement href="Policies.uml#_nl3Q8XLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_ns8JnXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nl338HLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_ns8JnnLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_ns8Jn3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_ns-lgHLeEfC2SqGceb3MGw" name="Exception">
+    <modelElement href="Policies.uml#_nnZh8HLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_ns-lgXLeEfC2SqGceb3MGw" position="1084.0,463.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_ns-lgnLeEfC2SqGceb3MGw" name="Reference">
+      <modelElement href="Policies.uml#_nnZh8XLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_ns-lg3LeEfC2SqGceb3MGw" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_nsuG2XLeEfC2SqGceb3MGw" name="PolicyController" associationsOut="_nsuG0HLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nlrqs3LeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_nsuG2nLeEfC2SqGceb3MGw" position="555.0,257.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_nsuG23LeEfC2SqGceb3MGw" name="LegacyStyledElement">
+      <modelElement href="Policies.uml#_nlrqtHLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_nsuG3HLeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nluG-XLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_nsuG3XLeEfC2SqGceb3MGw" label="+"/>
+    <attributes xmi:id="_nsuG3nLeEfC2SqGceb3MGw" name="policyService">
+      <modelElement href="Policies.uml#_nnaJAHLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nsuG33LeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nnawEHLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nsuG4HLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_nsuG4XLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsuG4nLeEfC2SqGceb3MGw" name="PolicyService">
+        <modelElement href="Policies.uml#_nlxxVHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <operations xmi:id="_nsuG43LeEfC2SqGceb3MGw" name="fetchByPolicyId">
+      <modelElement href="Policies.uml#_nlrqtXLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nsuG5HLeEfC2SqGceb3MGw" name="Generics">
+        <modelElement href="Policies.uml#_nlsRwHLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_nsuG5XLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nlsRxHLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nsuG5nLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_nsuG53LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_nsuG6HLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnXFsHLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_nsuG6XLeEfC2SqGceb3MGw" name="ResponseEntity">
+          <modelElement href="Policies.uml#_nnN7x3LeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_nsuG6nLeEfC2SqGceb3MGw" name="policyId">
+        <modelElement href="Policies.uml#_nlrqtnLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nsuG63LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_nsuG7HLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_nsuG7XLeEfC2SqGceb3MGw" name="fetchAllPolicies">
+      <modelElement href="Policies.uml#_nlsRx3LeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nsuG7nLeEfC2SqGceb3MGw" name="Generics">
+        <modelElement href="Policies.uml#_nlsRyHLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_nsuG73LeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nlsRyXLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nsuG8HLeEfC2SqGceb3MGw" label="~"/>
+      <cardinality xmi:id="_nsuG8XLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_nsuG8nLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnXFsXLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_nsuG83LeEfC2SqGceb3MGw" name="ResponseEntity">
+          <modelElement href="Policies.uml#_nnN7x3LeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+    </operations>
+    <operations xmi:id="_nsuG9HLeEfC2SqGceb3MGw" name="getPackagesByEligibility">
+      <modelElement href="Policies.uml#_nls40HLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nsuG9XLeEfC2SqGceb3MGw" name="Generics">
+        <modelElement href="Policies.uml#_nls403LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_nsuG9nLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nls42HLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nsuG93LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsuG-HLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_nsuG-XLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnXFsnLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_nsuG-nLeEfC2SqGceb3MGw" name="ResponseEntity">
+          <modelElement href="Policies.uml#_nnN7x3LeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_nsuG-3LeEfC2SqGceb3MGw" name="policyId">
+        <modelElement href="Policies.uml#_nls40XLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nsuG_HLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_nsuG_XLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_nsuG_nLeEfC2SqGceb3MGw" name="eligibility">
+        <modelElement href="Policies.uml#_nls40nLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nsuG_3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_nsuHAHLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_nsuHAXLeEfC2SqGceb3MGw" name="getPackagesByEligible">
+      <modelElement href="Policies.uml#_nls423LeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nsuHAnLeEfC2SqGceb3MGw" name="Generics">
+        <modelElement href="Policies.uml#_nls43XLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_nsuHA3LeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nls44XLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nsuHBHLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsuHBXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_nsuHBnLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnXFs3LeEfC2SqGceb3MGw"/>
+        <type xmi:id="_nsuHB3LeEfC2SqGceb3MGw" name="ResponseEntity">
+          <modelElement href="Policies.uml#_nnN7x3LeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_nsuHCHLeEfC2SqGceb3MGw" name="eligibility">
+        <modelElement href="Policies.uml#_nls43HLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nsuHCXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_nsuHCnLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_nsuHC3LeEfC2SqGceb3MGw" name="getPolicyByPackageId">
+      <modelElement href="Policies.uml#_nltf4HLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nsuHDHLeEfC2SqGceb3MGw" name="Generics">
+        <modelElement href="Policies.uml#_nltf4nLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_nsuHDXLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nltf5nLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nsuHDnLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsuHD3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_nsuHEHLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnXFtHLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_nsuHEXLeEfC2SqGceb3MGw" name="ResponseEntity">
+          <modelElement href="Policies.uml#_nnN7x3LeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_nsuHEnLeEfC2SqGceb3MGw" name="packageId">
+        <modelElement href="Policies.uml#_nltf4XLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nsuHE3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_nsuHFHLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_nsuHFXLeEfC2SqGceb3MGw" name="getPackageByPolicyId">
+      <modelElement href="Policies.uml#_nltf6XLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nsuHFnLeEfC2SqGceb3MGw" name="Generics">
+        <modelElement href="Policies.uml#_nltf7HLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_nsuHF3LeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nltf83LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nsuHGHLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsuHGXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_nsuHGnLeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnXFtXLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_nsuHG3LeEfC2SqGceb3MGw" name="ResponseEntity">
+          <modelElement href="Policies.uml#_nnN7x3LeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_nsuHHHLeEfC2SqGceb3MGw" name="packageId">
+        <modelElement href="Policies.uml#_nltf6nLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nsuHHXLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_nsuHHnLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+      <parameters xmi:id="_nsuHH3LeEfC2SqGceb3MGw" name="policyId">
+        <modelElement href="Policies.uml#_nltf63LeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nsuHIHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_nsuHIXLeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+    <operations xmi:id="_nsuHInLeEfC2SqGceb3MGw" name="getPackageById">
+      <modelElement href="Policies.uml#_nluG8HLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nsuHI3LeEfC2SqGceb3MGw" name="Generics">
+        <modelElement href="Policies.uml#_nluG8nLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <stereotypes xmi:id="_nsuHJHLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nluG9nLeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nsuHJXLeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nsuHJnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <outParameters xmi:id="_nsuHJ3LeEfC2SqGceb3MGw">
+        <modelElement href="Policies.uml#_nnXswHLeEfC2SqGceb3MGw"/>
+        <type xmi:id="_nsuHKHLeEfC2SqGceb3MGw" name="ResponseEntity">
+          <modelElement href="Policies.uml#_nnN7x3LeEfC2SqGceb3MGw"/>
+        </type>
+      </outParameters>
+      <parameters xmi:id="_nsuHKXLeEfC2SqGceb3MGw" name="packageId">
+        <modelElement href="Policies.uml#_nluG8XLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nsuHKnLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+        <type xmi:id="_nsuHK3LeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_nswjNHLeEfC2SqGceb3MGw" name="Policy" associationsIn="_ns4e4XLeEfC2SqGceb3MGw" associationsOut="_nsv8AHLeEfC2SqGceb3MGw _nsv8CXLeEfC2SqGceb3MGw _nswjEHLeEfC2SqGceb3MGw _nswjGXLeEfC2SqGceb3MGw _nswjInLeEfC2SqGceb3MGw _nswjK3LeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nluuAHLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_nswjNXLeEfC2SqGceb3MGw" position="1100.0,533.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_nswjNnLeEfC2SqGceb3MGw" name="LegacyStyledElement">
+      <modelElement href="Policies.uml#_nluuAXLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_nswjN3LeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nlwjMHLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_nswjOHLeEfC2SqGceb3MGw" label="+"/>
+    <attributes xmi:id="_nswjOXLeEfC2SqGceb3MGw" name="id">
+      <modelElement href="Policies.uml#_nnawEnLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nswjOnLeEfC2SqGceb3MGw" name="Annotations">
+        <modelElement href="Policies.uml#_nnawE3LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nswjO3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjPHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjPXLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjPnLeEfC2SqGceb3MGw" name="name">
+      <modelElement href="Policies.uml#_nnawFXLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjP3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjQHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjQXLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjQnLeEfC2SqGceb3MGw" name="description">
+      <modelElement href="Policies.uml#_nnawFnLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjQ3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjRHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjRXLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjRnLeEfC2SqGceb3MGw" name="coverage">
+      <modelElement href="Policies.uml#_nnawF3LeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjR3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjSHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjSXLeEfC2SqGceb3MGw" name="Coverage">
+        <modelElement href="Policies.uml#_nlvVEHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjSnLeEfC2SqGceb3MGw" name="packages">
+      <modelElement href="Policies.uml#_nnawGHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjS3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjTHLeEfC2SqGceb3MGw" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_nswjTXLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+        <modelElement href="Policies.uml#_nlvVFXLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjTnLeEfC2SqGceb3MGw" name="validFrom">
+      <modelElement href="Policies.uml#_nnbXIHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjT3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjUHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjUXLeEfC2SqGceb3MGw" name="LocalDate">
+        <modelElement href="Policies.uml#_nnQYAHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjUnLeEfC2SqGceb3MGw" name="validTo">
+      <modelElement href="Policies.uml#_nnbXIXLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjU3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjVHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjVXLeEfC2SqGceb3MGw" name="LocalDate">
+        <modelElement href="Policies.uml#_nnQYAHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjVnLeEfC2SqGceb3MGw" name="status">
+      <modelElement href="Policies.uml#_nnbXInLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjV3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjWHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjWXLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjWnLeEfC2SqGceb3MGw" name="createdAt">
+      <modelElement href="Policies.uml#_nnbXI3LeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjW3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjXHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjXXLeEfC2SqGceb3MGw" name="LocalDateTime">
+        <modelElement href="Policies.uml#_nnQYAnLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nswjXnLeEfC2SqGceb3MGw" name="updatedAt">
+      <modelElement href="Policies.uml#_nnbXJHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nswjX3LeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nswjYHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nswjYXLeEfC2SqGceb3MGw" name="LocalDateTime">
+        <modelElement href="Policies.uml#_nnQYAnLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:InterfaceVisual" xmi:id="_ns00inLeEfC2SqGceb3MGw" name="PolicyRepository" associationsIn="_ns00gHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nlxxUHLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_ns00i3LeEfC2SqGceb3MGw" position="879.0,486.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_ns00jHLeEfC2SqGceb3MGw" name="LegacyStyledElement">
+      <modelElement href="Policies.uml#_nlxxUXLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_ns00jXLeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nlxxUnLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_ns00jnLeEfC2SqGceb3MGw" label="+"/>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_nsy_UHLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage" associationsIn="_nsv8CXLeEfC2SqGceb3MGw _ns6UEHLeEfC2SqGceb3MGw _ns67IHLeEfC2SqGceb3MGw" associationsOut="_nsyYQHLeEfC2SqGceb3MGw _nsyYQXLeEfC2SqGceb3MGw _nsyYUnLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nlvVFXLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_nsy_UXLeEfC2SqGceb3MGw" position="874.0,601.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_nsy_UnLeEfC2SqGceb3MGw" keyword="static"/>
+    <stereotypes xmi:id="_nsy_U3LeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nlv8InLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_nsy_VHLeEfC2SqGceb3MGw" label="+"/>
+    <attributes xmi:id="_nsy_VXLeEfC2SqGceb3MGw" name="packageId">
+      <modelElement href="Policies.uml#_nnb-MHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_VnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_V3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsy_WHLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_WXLeEfC2SqGceb3MGw" name="name">
+      <modelElement href="Policies.uml#_nnb-MXLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_WnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_W3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsy_XHLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_XXLeEfC2SqGceb3MGw" name="description">
+      <modelElement href="Policies.uml#_nnb-MnLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_XnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_X3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsy_YHLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_YXLeEfC2SqGceb3MGw" name="testsIncluded">
+      <modelElement href="Policies.uml#_nnb-M3LeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_YnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_Y3LeEfC2SqGceb3MGw" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_nsy_ZHLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_ZXLeEfC2SqGceb3MGw" name="pricing">
+      <modelElement href="Policies.uml#_nnb-NXLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_ZnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_Z3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsy_aHLeEfC2SqGceb3MGw" name="PackagePricing">
+        <modelElement href="Policies.uml#_nlvVGHLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_aXLeEfC2SqGceb3MGw" name="features">
+      <modelElement href="Policies.uml#_nnclQHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_anLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_a3LeEfC2SqGceb3MGw" label="1..*" max="-1" min="1"/>
+      <type xmi:id="_nsy_bHLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_bXLeEfC2SqGceb3MGw" name="isActive">
+      <modelElement href="Policies.uml#_nnclQnLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_bnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_b3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsy_cHLeEfC2SqGceb3MGw" name="Boolean">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_cXLeEfC2SqGceb3MGw" name="createdAt">
+      <modelElement href="Policies.uml#_nnclQ3LeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_cnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_c3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsy_dHLeEfC2SqGceb3MGw" name="LocalDateTime">
+        <modelElement href="Policies.uml#_nnQYAnLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_dXLeEfC2SqGceb3MGw" name="updatedAt">
+      <modelElement href="Policies.uml#_nnclRHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_dnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_d3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsy_eHLeEfC2SqGceb3MGw" name="LocalDateTime">
+        <modelElement href="Policies.uml#_nnQYAnLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsy_eXLeEfC2SqGceb3MGw" name="eligibility">
+      <modelElement href="Policies.uml#_nnclRXLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsy_enLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsy_e3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsy_fHLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_nszmYHLeEfC2SqGceb3MGw" name="PackagePricing" associationsIn="_nsyYUnLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nlvVGHLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_nszmYXLeEfC2SqGceb3MGw" position="686.0,475.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_nszmYnLeEfC2SqGceb3MGw" keyword="static"/>
+    <stereotypes xmi:id="_nszmY3LeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nlv8IHLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_nszmZHLeEfC2SqGceb3MGw" label="+"/>
+    <attributes xmi:id="_nszmZXLeEfC2SqGceb3MGw" name="mrp">
+      <modelElement href="Policies.uml#_nnclRnLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nszmZnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nszmZ3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nszmaHLeEfC2SqGceb3MGw" name="Double">
+        <modelElement href="Policies.uml#_nnXswnLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nszmaXLeEfC2SqGceb3MGw" name="offerPrice">
+      <modelElement href="Policies.uml#_nndMUHLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nszmanLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nszma3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nszmbHLeEfC2SqGceb3MGw" name="Double">
+        <modelElement href="Policies.uml#_nnXswnLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nszmbXLeEfC2SqGceb3MGw" name="currency">
+      <modelElement href="Policies.uml#_nndMUXLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nszmbnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nszmb3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nszmcHLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nszmcXLeEfC2SqGceb3MGw" name="discount">
+      <modelElement href="Policies.uml#_nndMUnLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nszmcnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nszmc3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nszmdHLeEfC2SqGceb3MGw" name="Double">
+        <modelElement href="Policies.uml#_nnXswnLeEfC2SqGceb3MGw"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_nsxxMHLeEfC2SqGceb3MGw" name="Coverage" associationsIn="_nsv8AHLeEfC2SqGceb3MGw">
+    <modelElement href="Policies.uml#_nlvVEHLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_nsxxMXLeEfC2SqGceb3MGw" position="719.0,675.0" size="-1.0,-1.0"/>
+    <keywords xmi:id="_nsxxMnLeEfC2SqGceb3MGw" keyword="static"/>
+    <stereotypes xmi:id="_nsxxM3LeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nlvVE3LeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_nsxxNHLeEfC2SqGceb3MGw" label="+"/>
+    <attributes xmi:id="_nsxxNXLeEfC2SqGceb3MGw" name="amount">
+      <modelElement href="Policies.uml#_nnbXJXLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsxxNnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsxxN3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsxxOHLeEfC2SqGceb3MGw" name="Integer">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </type>
+    </attributes>
+    <attributes xmi:id="_nsxxOXLeEfC2SqGceb3MGw" name="currency">
+      <modelElement href="Policies.uml#_nnbXJnLeEfC2SqGceb3MGw"/>
+      <visibility xmi:id="_nsxxOnLeEfC2SqGceb3MGw" label="-"/>
+      <cardinality xmi:id="_nsxxO3LeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <type xmi:id="_nsxxPHLeEfC2SqGceb3MGw" name="String">
+        <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </type>
+    </attributes>
+  </nodes>
+  <nodes xsi:type="com.yattasolutions.uml.diagrams.classifier:ClassifierVisual" xmi:id="_nssRoHLeEfC2SqGceb3MGw" name="PoliciesApplication">
+    <modelElement href="Policies.uml#_nlqckHLeEfC2SqGceb3MGw"/>
+    <visualProperties xmi:id="_nssRoXLeEfC2SqGceb3MGw" position="487.0,484.0" size="-1.0,-1.0"/>
+    <stereotypes xmi:id="_nssRonLeEfC2SqGceb3MGw" name="LegacyStyledElement">
+      <modelElement href="Policies.uml#_nlrDoHLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <stereotypes xmi:id="_nssRo3LeEfC2SqGceb3MGw" name="Annotations">
+      <modelElement href="Policies.uml#_nlrDpXLeEfC2SqGceb3MGw"/>
+    </stereotypes>
+    <visibility xmi:id="_nssRpHLeEfC2SqGceb3MGw" label="+"/>
+    <operations xmi:id="_nssRpXLeEfC2SqGceb3MGw" name="main" staticOperation="true">
+      <modelElement href="Policies.uml#_nlrDoXLeEfC2SqGceb3MGw"/>
+      <stereotypes xmi:id="_nssRpnLeEfC2SqGceb3MGw" name="StyledElement">
+        <modelElement href="Policies.uml#_nlrDo3LeEfC2SqGceb3MGw"/>
+      </stereotypes>
+      <visibility xmi:id="_nssRp3LeEfC2SqGceb3MGw" label="+"/>
+      <cardinality xmi:id="_nssRqHLeEfC2SqGceb3MGw" label="1" max="1" min="1"/>
+      <parameters xmi:id="_nssRqXLeEfC2SqGceb3MGw" name="args">
+        <modelElement href="Policies.uml#_nlrDonLeEfC2SqGceb3MGw"/>
+        <cardinality xmi:id="_nssRqnLeEfC2SqGceb3MGw" label="1..*" max="-1" min="1"/>
+        <type xmi:id="_nssRq3LeEfC2SqGceb3MGw" name="String">
+          <modelElement href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        </type>
+      </parameters>
+    </operations>
+  </nodes>
+</com.yattasolutions.uml.diagrams.classifier:ClassDiagram>

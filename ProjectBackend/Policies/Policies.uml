@@ -1,0 +1,1158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:UMLLabProfile="http:///schemas/UMLLabProfile/NS/0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http:///schemas/UMLLabProfile/NS/0 pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile">
+  <uml:Model xmi:id="_nYIW4HLeEfC2SqGceb3MGw" name="Policies">
+    <eAnnotations xmi:id="_nfgKMHLeEfC2SqGceb3MGw" source="http://ns.yatta.de/umllab">
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_nfgKMXLeEfC2SqGceb3MGw" source="codegen">
+        <details xmi:id="_nfgKMnLeEfC2SqGceb3MGw" key="codegenDirectory" value="/Policies/src/main/java"/>
+        <details xmi:id="_np9GsHLeEfC2SqGceb3MGw" key="AssociatedSourceCode" value="/Policies/src/main/java/training/iqgateway/PoliciesApplication.java;4245627847/1;/Policies/src/main/java/training/iqgateway/controller/PolicyController.java;157068915/1;/Policies/src/main/java/training/iqgateway/entity/Policy.java;3836880825/1;/Policies/src/main/java/training/iqgateway/repository/PolicyRepository.java;3020893786/1;/Policies/src/main/java/training/iqgateway/service/PolicyService.java;885239743/1;/Policies/src/test/java/com/example/demo/PoliciesApplicationTests.java;2880580745/1;"/>
+      </contents>
+    </eAnnotations>
+    <elementImport xmi:id="_nljH0HLeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#boolean"/>
+    </elementImport>
+    <elementImport xmi:id="_nljH0XLeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#byte"/>
+    </elementImport>
+    <elementImport xmi:id="_nljH0nLeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#char"/>
+    </elementImport>
+    <elementImport xmi:id="_nljH03LeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#double"/>
+    </elementImport>
+    <elementImport xmi:id="_nljH1HLeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#float"/>
+    </elementImport>
+    <elementImport xmi:id="_nljH1XLeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#int"/>
+    </elementImport>
+    <elementImport xmi:id="_nljH1nLeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#long"/>
+    </elementImport>
+    <elementImport xmi:id="_nljH13LeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/JavaPrimitiveTypes.library.uml#short"/>
+    </elementImport>
+    <elementImport xmi:id="_nljH2HLeEfC2SqGceb3MGw">
+      <importedElement xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </elementImport>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nlcaIHLeEfC2SqGceb3MGw" name="training">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nldoQXLeEfC2SqGceb3MGw" name="iqgateway">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nlfdcXLeEfC2SqGceb3MGw" name="entity">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nlfdcnLeEfC2SqGceb3MGw" name="Policy">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nlmLMHLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+              <packagedElement xmi:type="uml:Class" xmi:id="_nnVQhXLeEfC2SqGceb3MGw" name="PackagePricing"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Class" xmi:id="_nnPJ4HLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage"/>
+            <packagedElement xmi:type="uml:Class" xmi:id="_nnVQg3LeEfC2SqGceb3MGw" name="Coverage"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_nluuAHLeEfC2SqGceb3MGw" name="Policy">
+            <ownedAttribute xmi:id="_nnawEnLeEfC2SqGceb3MGw" name="id" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_nnawFXLeEfC2SqGceb3MGw" name="name" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_nnawFnLeEfC2SqGceb3MGw" name="description" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_nnawF3LeEfC2SqGceb3MGw" name="coverage" visibility="private" type="_nlvVEHLeEfC2SqGceb3MGw" association="_nnhdw3LeEfC2SqGceb3MGw"/>
+            <ownedAttribute xmi:id="_nnawGHLeEfC2SqGceb3MGw" name="packages" visibility="private" type="_nlvVFXLeEfC2SqGceb3MGw" isOrdered="true" association="_nnhdxnLeEfC2SqGceb3MGw">
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nnawGXLeEfC2SqGceb3MGw" value="*"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_nnbXIHLeEfC2SqGceb3MGw" name="validFrom" visibility="private" type="_nnQYAHLeEfC2SqGceb3MGw" association="_nnhdyXLeEfC2SqGceb3MGw"/>
+            <ownedAttribute xmi:id="_nnbXIXLeEfC2SqGceb3MGw" name="validTo" visibility="private" type="_nnQYAHLeEfC2SqGceb3MGw" association="_nniE0XLeEfC2SqGceb3MGw"/>
+            <ownedAttribute xmi:id="_nnbXInLeEfC2SqGceb3MGw" name="status" visibility="private">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+            </ownedAttribute>
+            <ownedAttribute xmi:id="_nnbXI3LeEfC2SqGceb3MGw" name="createdAt" visibility="private" type="_nnQYAnLeEfC2SqGceb3MGw" association="_nniE1HLeEfC2SqGceb3MGw"/>
+            <ownedAttribute xmi:id="_nnbXJHLeEfC2SqGceb3MGw" name="updatedAt" visibility="private" type="_nnQYAnLeEfC2SqGceb3MGw" association="_nniE13LeEfC2SqGceb3MGw"/>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_nlvVEHLeEfC2SqGceb3MGw" name="Coverage">
+              <eAnnotations xmi:id="_nlvVEXLeEfC2SqGceb3MGw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                <details xmi:id="_nlvVEnLeEfC2SqGceb3MGw" key="static"/>
+              </eAnnotations>
+              <ownedAttribute xmi:id="_nnbXJXLeEfC2SqGceb3MGw" name="amount" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_nnbXJnLeEfC2SqGceb3MGw" name="currency" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+            </nestedClassifier>
+            <nestedClassifier xmi:type="uml:Class" xmi:id="_nlvVFXLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage">
+              <eAnnotations xmi:id="_nlvVFnLeEfC2SqGceb3MGw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                <details xmi:id="_nlvVF3LeEfC2SqGceb3MGw" key="static"/>
+              </eAnnotations>
+              <ownedAttribute xmi:id="_nnb-MHLeEfC2SqGceb3MGw" name="packageId" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_nnb-MXLeEfC2SqGceb3MGw" name="name" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_nnb-MnLeEfC2SqGceb3MGw" name="description" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_nnb-M3LeEfC2SqGceb3MGw" name="testsIncluded" visibility="private" isOrdered="true">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nnb-NHLeEfC2SqGceb3MGw" value="*"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_nnb-NXLeEfC2SqGceb3MGw" name="pricing" visibility="private" type="_nlvVGHLeEfC2SqGceb3MGw" association="_nniE2nLeEfC2SqGceb3MGw"/>
+              <ownedAttribute xmi:id="_nnclQHLeEfC2SqGceb3MGw" name="features" visibility="private" isOrdered="true">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nnclQXLeEfC2SqGceb3MGw" value="*"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_nnclQnLeEfC2SqGceb3MGw" name="isActive" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+              </ownedAttribute>
+              <ownedAttribute xmi:id="_nnclQ3LeEfC2SqGceb3MGw" name="createdAt" visibility="private" type="_nnQYAnLeEfC2SqGceb3MGw" association="_nniE3XLeEfC2SqGceb3MGw"/>
+              <ownedAttribute xmi:id="_nnclRHLeEfC2SqGceb3MGw" name="updatedAt" visibility="private" type="_nnQYAnLeEfC2SqGceb3MGw" association="_nniE4HLeEfC2SqGceb3MGw"/>
+              <ownedAttribute xmi:id="_nnclRXLeEfC2SqGceb3MGw" name="eligibility" visibility="private">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedAttribute>
+              <nestedClassifier xmi:type="uml:Class" xmi:id="_nlvVGHLeEfC2SqGceb3MGw" name="PackagePricing">
+                <eAnnotations xmi:id="_nlvVGXLeEfC2SqGceb3MGw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+                  <details xmi:id="_nlvVGnLeEfC2SqGceb3MGw" key="static"/>
+                </eAnnotations>
+                <ownedAttribute xmi:id="_nnclRnLeEfC2SqGceb3MGw" name="mrp" visibility="private" type="_nnXswnLeEfC2SqGceb3MGw"/>
+                <ownedAttribute xmi:id="_nndMUHLeEfC2SqGceb3MGw" name="offerPrice" visibility="private" type="_nnXswnLeEfC2SqGceb3MGw"/>
+                <ownedAttribute xmi:id="_nndMUXLeEfC2SqGceb3MGw" name="currency" visibility="private">
+                  <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+                </ownedAttribute>
+                <ownedAttribute xmi:id="_nndMUnLeEfC2SqGceb3MGw" name="discount" visibility="private" type="_nnXswnLeEfC2SqGceb3MGw"/>
+              </nestedClassifier>
+            </nestedClassifier>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnhdw3LeEfC2SqGceb3MGw" name="" memberEnd="_nnhdxHLeEfC2SqGceb3MGw _nnawF3LeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnhdxHLeEfC2SqGceb3MGw" name="" type="_nluuAHLeEfC2SqGceb3MGw" association="_nnhdw3LeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnhdxnLeEfC2SqGceb3MGw" name="" memberEnd="_nnhdx3LeEfC2SqGceb3MGw _nnawGHLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnhdx3LeEfC2SqGceb3MGw" name="" type="_nluuAHLeEfC2SqGceb3MGw" association="_nnhdxnLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnhdyXLeEfC2SqGceb3MGw" name="" memberEnd="_nnhdynLeEfC2SqGceb3MGw _nnbXIHLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnhdynLeEfC2SqGceb3MGw" name="" type="_nluuAHLeEfC2SqGceb3MGw" association="_nnhdyXLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nniE0XLeEfC2SqGceb3MGw" name="" memberEnd="_nniE0nLeEfC2SqGceb3MGw _nnbXIXLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nniE0nLeEfC2SqGceb3MGw" name="" type="_nluuAHLeEfC2SqGceb3MGw" association="_nniE0XLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nniE1HLeEfC2SqGceb3MGw" name="" memberEnd="_nniE1XLeEfC2SqGceb3MGw _nnbXI3LeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nniE1XLeEfC2SqGceb3MGw" name="" type="_nluuAHLeEfC2SqGceb3MGw" association="_nniE1HLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nniE13LeEfC2SqGceb3MGw" name="" memberEnd="_nniE2HLeEfC2SqGceb3MGw _nnbXJHLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nniE2HLeEfC2SqGceb3MGw" name="" type="_nluuAHLeEfC2SqGceb3MGw" association="_nniE13LeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nniE2nLeEfC2SqGceb3MGw" name="" memberEnd="_nniE23LeEfC2SqGceb3MGw _nnb-NXLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nniE23LeEfC2SqGceb3MGw" name="" type="_nlvVFXLeEfC2SqGceb3MGw" association="_nniE2nLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nniE3XLeEfC2SqGceb3MGw" name="" memberEnd="_nniE3nLeEfC2SqGceb3MGw _nnclQ3LeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nniE3nLeEfC2SqGceb3MGw" name="" type="_nlvVFXLeEfC2SqGceb3MGw" association="_nniE3XLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nniE4HLeEfC2SqGceb3MGw" name="" memberEnd="_nniE4XLeEfC2SqGceb3MGw _nnclRHLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nniE4XLeEfC2SqGceb3MGw" name="" type="_nlvVFXLeEfC2SqGceb3MGw" association="_nniE4HLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nlfdc3LeEfC2SqGceb3MGw" name="service">
+          <packagedElement xmi:type="uml:Class" xmi:id="_nlxxVHLeEfC2SqGceb3MGw" name="PolicyService">
+            <ownedAttribute xmi:id="_nndMU3LeEfC2SqGceb3MGw" name="policyRepository" visibility="package" type="_nlxxUHLeEfC2SqGceb3MGw" association="_nniE43LeEfC2SqGceb3MGw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBh3LeEfC2SqGceb3MGw" name="getAllPolicies" specification="_nlzmgHLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBiHLeEfC2SqGceb3MGw" type="_nluuAHLeEfC2SqGceb3MGw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nnfBiXLeEfC2SqGceb3MGw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>return policyRepository.findAll();&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBinLeEfC2SqGceb3MGw" name="getPolicyById" specification="_nlzmhHLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBi3LeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBjHLeEfC2SqGceb3MGw" type="_nnN7w3LeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>return policyRepository.findById(policyId);&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBjXLeEfC2SqGceb3MGw" name="getPackagesByEligibility" specification="_nlzmiHLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBjnLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBj3LeEfC2SqGceb3MGw" name="eligibility">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBkHLeEfC2SqGceb3MGw" type="_nnTbUnLeEfC2SqGceb3MGw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nnfBkXLeEfC2SqGceb3MGw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>Optional&lt;Policy> policy = getPolicyById(policyId);
+		if (policy.isPresent()) {
+			return policy.get().getPackages()
+					.stream()
+					.filter(pkg -> pkg.getEligibility() != null &amp;&amp; pkg.getEligibility().equalsIgnoreCase(eligibility))
+					.toList();
+		}
+		return List.of(); // Return an empty list if policy is not found
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBknLeEfC2SqGceb3MGw" name="getPackagesByEligible" specification="_nlzmjnLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBk3LeEfC2SqGceb3MGw" name="eligibility">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBlHLeEfC2SqGceb3MGw" type="_nnTbUnLeEfC2SqGceb3MGw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nnfBlXLeEfC2SqGceb3MGw" value="*"/>
+              </ownedParameter>
+              <language>java</language>
+              <body>System.out.println(&quot;Method called&quot;);&#xD;
+		&#xD;
+		System.out.println(&quot;Policy all &quot; + policyRepository.findAll());
+		List&lt;Policy.EmbeddedPolicyPackage> packages = policyRepository.findAll()
+				.stream()
+				.flatMap(policy -> policy.getPackages().stream())
+				.filter(pkg -> pkg.getEligibility() != null &amp;&amp; pkg.getEligibility().equalsIgnoreCase(eligibility))
+				.toList();&#xD;
+		&#xD;
+		System.out.println(&quot;Packages: &quot; + packages);&#xD;
+		 &#xD;
+		 return packages;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBlnLeEfC2SqGceb3MGw" name="getPolicyByPackageId" specification="_nl0NkHLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBl3LeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBmHLeEfC2SqGceb3MGw" type="_nluuAHLeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>return policyRepository.findAll()
+				.stream()
+				.filter(policy -> policy.getPackages()
+						.stream()
+						.anyMatch(pkg -> pkg.getPackageId().equals(packageId)))
+				.findFirst()
+				.orElse(null);
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBmXLeEfC2SqGceb3MGw" name="getPackageByPolicyId" specification="_nl0Nk3LeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBmnLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBm3LeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBnHLeEfC2SqGceb3MGw" type="_nnTbUnLeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>return policyRepository.findAll()
+				.stream()&#xD;
+				.filter(policy -> policy.getId().equals(policyId))&#xD;
+				.flatMap(policy -> policy.getPackages().stream())&#xD;
+				.filter(pkg -> pkg.getPackageId().equals(packageId))&#xD;
+				.findFirst()&#xD;
+				.orElse(null);&#xD;
+		
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBnXLeEfC2SqGceb3MGw" name="getPackageById" specification="_nl0Nl3LeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBnnLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBn3LeEfC2SqGceb3MGw" type="_nnTbUnLeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>return policyRepository.findAll()
+				.stream()
+				.flatMap(policy -> policy.getPackages().stream())
+				.filter(pkg -> pkg.getPackageId().equals(packageId))
+				.findFirst()
+				.orElse(null);
+	</body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_nlzmgHLeEfC2SqGceb3MGw" name="getAllPolicies" method="_nnfBh3LeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nlzmgXLeEfC2SqGceb3MGw" type="_nluuAHLeEfC2SqGceb3MGw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nlzmgnLeEfC2SqGceb3MGw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nlzmhHLeEfC2SqGceb3MGw" name="getPolicyById" method="_nnfBinLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nlzmhXLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnY64nLeEfC2SqGceb3MGw" type="_nnN7w3LeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nlzmiHLeEfC2SqGceb3MGw" name="getPackagesByEligibility" method="_nnfBjXLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nlzmiXLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nlzminLeEfC2SqGceb3MGw" name="eligibility">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nlzmi3LeEfC2SqGceb3MGw" type="_nnTbUnLeEfC2SqGceb3MGw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nlzmjHLeEfC2SqGceb3MGw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nlzmjnLeEfC2SqGceb3MGw" name="getPackagesByEligible" method="_nnfBknLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nlzmj3LeEfC2SqGceb3MGw" name="eligibility">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nlzmkHLeEfC2SqGceb3MGw" type="_nnTbUnLeEfC2SqGceb3MGw" isOrdered="true" direction="return">
+                <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nlzmkXLeEfC2SqGceb3MGw" value="*"/>
+              </ownedParameter>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nl0NkHLeEfC2SqGceb3MGw" name="getPolicyByPackageId" method="_nnfBlnLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nl0NkXLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnTbVHLeEfC2SqGceb3MGw" type="_nluuAHLeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nl0Nk3LeEfC2SqGceb3MGw" name="getPackageByPolicyId" method="_nnfBmXLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nl0NlHLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nl0NlXLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnTbVXLeEfC2SqGceb3MGw" type="_nnTbUnLeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nl0Nl3LeEfC2SqGceb3MGw" name="getPackageById" method="_nnfBnXLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nl0NmHLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnTbVnLeEfC2SqGceb3MGw" type="_nnTbUnLeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nniE43LeEfC2SqGceb3MGw" name="" memberEnd="_nniE5HLeEfC2SqGceb3MGw _nndMU3LeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nniE5HLeEfC2SqGceb3MGw" name="" type="_nlxxVHLeEfC2SqGceb3MGw" association="_nniE43LeEfC2SqGceb3MGw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nlh5sHLeEfC2SqGceb3MGw" name="controller">
+          <packagedElement xmi:type="uml:Class" xmi:id="_nlrqs3LeEfC2SqGceb3MGw" name="PolicyController">
+            <ownedAttribute xmi:id="_nnaJAHLeEfC2SqGceb3MGw" name="policyService" visibility="package" type="_nlxxVHLeEfC2SqGceb3MGw" association="_nnhdwHLeEfC2SqGceb3MGw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nneac3LeEfC2SqGceb3MGw" name="fetchByPolicyId" specification="_nlrqtXLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nneadHLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nneadXLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>Optional&lt;Policy> policy = policyService.getPolicyById(policyId);&#xD;
+		if(policy.isEmpty()) {&#xD;
+			return ResponseEntity.badRequest().build();&#xD;
+		}&#xD;
+		return ResponseEntity.ok(policy.get());&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nneadnLeEfC2SqGceb3MGw" name="fetchAllPolicies" specification="_nlsRx3LeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnead3LeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;Policy> policies = policyService.getAllPolicies();&#xD;
+		if(policies.isEmpty()) {&#xD;
+			return ResponseEntity.badRequest().build();&#xD;
+		}&#xD;
+		return ResponseEntity.ok(policies);&#xD;
+	</body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nneaeHLeEfC2SqGceb3MGw" name="getPackagesByEligibility" specification="_nls40HLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nneaeXLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nneaenLeEfC2SqGceb3MGw" name="eligibility">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nneae3LeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>List&lt;EmbeddedPolicyPackage> packages =  policyService.getPackagesByEligibility(policyId, eligibility); &#xD;
+	      &#xD;
+	      return packages.isEmpty() ? ResponseEntity.notFound().build() : ResponseEntity.ok(packages);&#xD;
+	      &#xD;
+	    </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nneafHLeEfC2SqGceb3MGw" name="getPackagesByEligible" specification="_nls423LeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nneafXLeEfC2SqGceb3MGw" name="eligibility">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nneafnLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>System.out.println(&quot;Eligibility: &quot; + eligibility);
+
+	      List&lt;EmbeddedPolicyPackage> packages =  policyService.getPackagesByEligible(eligibility); 
+	      
+	      return packages.isEmpty() ? ResponseEntity.notFound().build() : ResponseEntity.ok(packages);
+	      
+	    </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nneaf3LeEfC2SqGceb3MGw" name="getPolicyByPackageId" specification="_nltf4HLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nneagHLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nneagXLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>Policy policy = policyService.getPolicyByPackageId(packageId);
+	        if (policy == null) {
+	            return ResponseEntity.notFound().build();
+	        }
+	        return ResponseEntity.ok(policy);
+	    </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBgHLeEfC2SqGceb3MGw" name="getPackageByPolicyId" specification="_nltf6XLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBgXLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBgnLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBg3LeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>EmbeddedPolicyPackage embeddedPackage = policyService.getPackageByPolicyId(packageId, policyId);
+	        if (embeddedPackage == null) {
+	            return ResponseEntity.notFound().build();
+	        }
+	        return ResponseEntity.ok(embeddedPackage);
+	    </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfBhHLeEfC2SqGceb3MGw" name="getPackageById" specification="_nluG8HLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnfBhXLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnfBhnLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+              <language>java</language>
+              <body>EmbeddedPolicyPackage embeddedPackage = policyService.getPackageById(packageId);
+	        if (embeddedPackage == null) {
+	            return ResponseEntity.notFound().build();
+	        }
+	        return ResponseEntity.ok(embeddedPackage);
+	    </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_nlrqtXLeEfC2SqGceb3MGw" name="fetchByPolicyId" visibility="package" method="_nneac3LeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nlrqtnLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnXFsHLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nlsRx3LeEfC2SqGceb3MGw" name="fetchAllPolicies" visibility="package" method="_nneadnLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nnXFsXLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nls40HLeEfC2SqGceb3MGw" name="getPackagesByEligibility" method="_nneaeHLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nls40XLeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nls40nLeEfC2SqGceb3MGw" name="eligibility">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnXFsnLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nls423LeEfC2SqGceb3MGw" name="getPackagesByEligible" method="_nneafHLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nls43HLeEfC2SqGceb3MGw" name="eligibility">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnXFs3LeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nltf4HLeEfC2SqGceb3MGw" name="getPolicyByPackageId" method="_nneaf3LeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nltf4XLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnXFtHLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nltf6XLeEfC2SqGceb3MGw" name="getPackageByPolicyId" method="_nnfBgHLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nltf6nLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nltf63LeEfC2SqGceb3MGw" name="policyId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnXFtXLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+            <ownedOperation xmi:id="_nluG8HLeEfC2SqGceb3MGw" name="getPackageById" method="_nnfBhHLeEfC2SqGceb3MGw">
+              <ownedParameter xmi:id="_nluG8XLeEfC2SqGceb3MGw" name="packageId">
+                <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              </ownedParameter>
+              <ownedParameter xmi:id="_nnXswHLeEfC2SqGceb3MGw" type="_nnN7x3LeEfC2SqGceb3MGw" direction="return"/>
+            </ownedOperation>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnhdwHLeEfC2SqGceb3MGw" name="" memberEnd="_nnhdwXLeEfC2SqGceb3MGw _nnaJAHLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnhdwXLeEfC2SqGceb3MGw" name="" type="_nlrqs3LeEfC2SqGceb3MGw" association="_nnhdwHLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nlk9AXLeEfC2SqGceb3MGw" name="repository">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_nlxxUHLeEfC2SqGceb3MGw" name="PolicyRepository">
+            <generalization xmi:id="_nnY64HLeEfC2SqGceb3MGw" general="_nnSNMHLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nlqckHLeEfC2SqGceb3MGw" name="PoliciesApplication">
+          <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nneacHLeEfC2SqGceb3MGw" name="main" specification="_nlrDoXLeEfC2SqGceb3MGw">
+            <ownedParameter xmi:id="_nneacXLeEfC2SqGceb3MGw" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nneacnLeEfC2SqGceb3MGw" value="*"/>
+            </ownedParameter>
+            <language>java</language>
+            <body>SpringApplication.run(PoliciesApplication.class, args);
+	</body>
+          </ownedBehavior>
+          <ownedOperation xmi:id="_nlrDoXLeEfC2SqGceb3MGw" name="main" isStatic="true" method="_nneacHLeEfC2SqGceb3MGw">
+            <ownedParameter xmi:id="_nlrDonLeEfC2SqGceb3MGw" name="args">
+              <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+              <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_nlrDpHLeEfC2SqGceb3MGw" value="*"/>
+            </ownedParameter>
+          </ownedOperation>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nldBMHLeEfC2SqGceb3MGw" name="org">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nldBMXLeEfC2SqGceb3MGw" name="springframework">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nldBMnLeEfC2SqGceb3MGw" name="boot">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nldBM3LeEfC2SqGceb3MGw" name="autoconfigure">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nldBNHLeEfC2SqGceb3MGw" name="jdbc">
+              <packagedElement xmi:type="uml:Class" xmi:id="_nnNUsXLeEfC2SqGceb3MGw" name="DataSourceAutoConfiguration"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Interface" xmi:id="_nnMtoXLeEfC2SqGceb3MGw" name="SpringBootApplication"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_nlmLJ3LeEfC2SqGceb3MGw" name="test">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nlmLKHLeEfC2SqGceb3MGw" name="autoconfigure">
+              <packagedElement xmi:type="uml:Package" xmi:id="_nlmLKXLeEfC2SqGceb3MGw" name="web">
+                <packagedElement xmi:type="uml:Package" xmi:id="_nlmLKnLeEfC2SqGceb3MGw" name="servlet">
+                  <packagedElement xmi:type="uml:Interface" xmi:id="_nnUpdHLeEfC2SqGceb3MGw" name="AutoConfigureMockMvc"/>
+                </packagedElement>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_nlmLK3LeEfC2SqGceb3MGw" name="context">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnUpdnLeEfC2SqGceb3MGw" name="SpringBootTest"/>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_nlmLLHLeEfC2SqGceb3MGw" name="mock">
+              <packagedElement xmi:type="uml:Package" xmi:id="_nlmLLXLeEfC2SqGceb3MGw" name="mockito">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_nnUpeHLeEfC2SqGceb3MGw" name="MockBean"/>
+              </packagedElement>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Class" xmi:id="_nnMGkHLeEfC2SqGceb3MGw" name="SpringApplication"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nldBNXLeEfC2SqGceb3MGw" name="cloud">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nldBNnLeEfC2SqGceb3MGw" name="client">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nldoQHLeEfC2SqGceb3MGw" name="discovery">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnNUs3LeEfC2SqGceb3MGw" name="EnableDiscoveryClient"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nlePUnLeEfC2SqGceb3MGw" name="beans">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nle2YHLeEfC2SqGceb3MGw" name="factory">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nle2YXLeEfC2SqGceb3MGw" name="annotation">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnN7xXLeEfC2SqGceb3MGw" name="Autowired"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nle2YnLeEfC2SqGceb3MGw" name="http">
+          <packagedElement xmi:type="uml:Class" xmi:id="_nnN7x3LeEfC2SqGceb3MGw" name="ResponseEntity"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nle2Y3LeEfC2SqGceb3MGw" name="stereotype">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_nnN7yXLeEfC2SqGceb3MGw" name="Controller"/>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_nnS0QXLeEfC2SqGceb3MGw" name="Repository"/>
+          <packagedElement xmi:type="uml:Interface" xmi:id="_nnTbUHLeEfC2SqGceb3MGw" name="Service"/>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nle2ZHLeEfC2SqGceb3MGw" name="web">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nle2ZXLeEfC2SqGceb3MGw" name="bind">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nlfdcHLeEfC2SqGceb3MGw" name="annotation">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnOi0XLeEfC2SqGceb3MGw" name="GetMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnOi03LeEfC2SqGceb3MGw" name="PathVariable"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnOi1XLeEfC2SqGceb3MGw" name="RequestMapping"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnOi13LeEfC2SqGceb3MGw" name="RequestParam"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnOi2XLeEfC2SqGceb3MGw" name="RestController"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nljH2nLeEfC2SqGceb3MGw" name="data">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nljH23LeEfC2SqGceb3MGw" name="annotation">
+            <packagedElement xmi:type="uml:Interface" xmi:id="_nnPw8HLeEfC2SqGceb3MGw" name="Id"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_nljH3HLeEfC2SqGceb3MGw" name="mongodb">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nljH3XLeEfC2SqGceb3MGw" name="core">
+              <packagedElement xmi:type="uml:Package" xmi:id="_nljH3nLeEfC2SqGceb3MGw" name="mapping">
+                <packagedElement xmi:type="uml:Interface" xmi:id="_nnPw8nLeEfC2SqGceb3MGw" name="Document"/>
+              </packagedElement>
+            </packagedElement>
+            <packagedElement xmi:type="uml:Package" xmi:id="_nlk9AHLeEfC2SqGceb3MGw" name="repository">
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnSNMHLeEfC2SqGceb3MGw" name="MongoRepository"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nlmLIXLeEfC2SqGceb3MGw" name="test">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nlmLInLeEfC2SqGceb3MGw" name="web">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nlmLI3LeEfC2SqGceb3MGw" name="servlet">
+              <packagedElement xmi:type="uml:Package" xmi:id="_nlmLJHLeEfC2SqGceb3MGw" name="request">
+                <packagedElement xmi:type="uml:Class" xmi:id="_nnUCY3LeEfC2SqGceb3MGw" name="MockMvcRequestBuilders"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Package" xmi:id="_nlmLJXLeEfC2SqGceb3MGw" name="result">
+                <packagedElement xmi:type="uml:Class" xmi:id="_nnUCZXLeEfC2SqGceb3MGw" name="MockMvcResultMatchers"/>
+              </packagedElement>
+              <packagedElement xmi:type="uml:Class" xmi:id="_nnUpfHLeEfC2SqGceb3MGw" name="MockMvc"/>
+              <packagedElement xmi:type="uml:Interface" xmi:id="_nnVQgXLeEfC2SqGceb3MGw" name="MvcResult"/>
+            </packagedElement>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Package" xmi:id="_nlmLLnLeEfC2SqGceb3MGw" name="context">
+            <packagedElement xmi:type="uml:Package" xmi:id="_nlmLL3LeEfC2SqGceb3MGw" name="junit4">
+              <packagedElement xmi:type="uml:Class" xmi:id="_nnUpenLeEfC2SqGceb3MGw" name="SpringRunner"/>
+            </packagedElement>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nllkEnLeEfC2SqGceb3MGw" name="junit">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nllkE3LeEfC2SqGceb3MGw" name="jupiter">
+          <packagedElement xmi:type="uml:Package" xmi:id="_nllkFHLeEfC2SqGceb3MGw" name="api">
+            <packagedElement xmi:type="uml:Class" xmi:id="_nnTbV3LeEfC2SqGceb3MGw" name="Assertions"/>
+            <packagedElement xmi:type="uml:Interface" xmi:id="_nnUCa3LeEfC2SqGceb3MGw" name="BeforeEach"/>
+            <packagedElement xmi:type="uml:Interface" xmi:id="_nnUpcHLeEfC2SqGceb3MGw" name="Test"/>
+          </packagedElement>
+        </packagedElement>
+        <packagedElement xmi:type="uml:Package" xmi:id="_nlmLJnLeEfC2SqGceb3MGw" name="runner">
+          <packagedElement xmi:type="uml:Interface" xmi:id="_nnUpcnLeEfC2SqGceb3MGw" name="RunWith"/>
+        </packagedElement>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nlmLIHLeEfC2SqGceb3MGw" name="mockito">
+        <packagedElement xmi:type="uml:Class" xmi:id="_nnUCYXLeEfC2SqGceb3MGw" name="Mockito"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nlePUHLeEfC2SqGceb3MGw" name="java">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nlePUXLeEfC2SqGceb3MGw" name="util">
+        <packagedElement xmi:type="uml:Interface" xmi:id="_nnN7wXLeEfC2SqGceb3MGw" name="List"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nnN7w3LeEfC2SqGceb3MGw" name="Optional"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nnUCZ3LeEfC2SqGceb3MGw" name="Arrays"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nnUCaXLeEfC2SqGceb3MGw" name="Collections"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nljH33LeEfC2SqGceb3MGw" name="time">
+        <packagedElement xmi:type="uml:Class" xmi:id="_nnQYAHLeEfC2SqGceb3MGw" name="LocalDate"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nnQYAnLeEfC2SqGceb3MGw" name="LocalDateTime"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Package" xmi:id="_nnXswXLeEfC2SqGceb3MGw" name="lang">
+        <packagedElement xmi:type="uml:DataType" xmi:id="_nnXswnLeEfC2SqGceb3MGw" name="Double"/>
+        <packagedElement xmi:type="uml:Class" xmi:id="_nnZh8HLeEfC2SqGceb3MGw" name="Exception"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nljH2XLeEfC2SqGceb3MGw" name="lombok"/>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nlk9AnLeEfC2SqGceb3MGw" name="Policy">
+      <packagedElement xmi:type="uml:Class" xmi:id="_nnTbUnLeEfC2SqGceb3MGw" name="EmbeddedPolicyPackage"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Package" xmi:id="_nllkEHLeEfC2SqGceb3MGw" name="com">
+      <packagedElement xmi:type="uml:Package" xmi:id="_nllkEXLeEfC2SqGceb3MGw" name="example">
+        <packagedElement xmi:type="uml:Package" xmi:id="_nlmyMHLeEfC2SqGceb3MGw" name="demo">
+          <packagedElement xmi:type="uml:Class" xmi:id="_nl0NnHLeEfC2SqGceb3MGw" name="PoliciesApplicationTests" visibility="package">
+            <eAnnotations xmi:id="_nl00oHLeEfC2SqGceb3MGw" source="http://ns.yatta.de/umllab">
+              <contents xmi:type="ecore:EAnnotation" xmi:id="_nl00oXLeEfC2SqGceb3MGw" source="codegen">
+                <details xmi:id="_nl00onLeEfC2SqGceb3MGw" key="codegenDirectory" value="/Policies/src/test/java"/>
+              </contents>
+            </eAnnotations>
+            <ownedAttribute xmi:id="_nndzYHLeEfC2SqGceb3MGw" name="mockMvc" visibility="private" type="_nnUpfHLeEfC2SqGceb3MGw" association="_nnir4XLeEfC2SqGceb3MGw"/>
+            <ownedAttribute xmi:id="_nndzY3LeEfC2SqGceb3MGw" name="policyService" visibility="private" type="_nlxxVHLeEfC2SqGceb3MGw" association="_nnir5HLeEfC2SqGceb3MGw"/>
+            <ownedAttribute xmi:id="_nndzZnLeEfC2SqGceb3MGw" name="testPolicy" visibility="private" type="_nluuAHLeEfC2SqGceb3MGw" association="_nnir53LeEfC2SqGceb3MGw"/>
+            <ownedAttribute xmi:id="_nndzZ3LeEfC2SqGceb3MGw" name="testPackage1" visibility="private" type="_nlvVFXLeEfC2SqGceb3MGw" association="_nnir6nLeEfC2SqGceb3MGw"/>
+            <ownedAttribute xmi:id="_nndzaHLeEfC2SqGceb3MGw" name="testPackage2" visibility="private" type="_nlvVFXLeEfC2SqGceb3MGw" association="_nnir7XLeEfC2SqGceb3MGw"/>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfokHLeEfC2SqGceb3MGw" name="setUp" specification="_nl1bsHLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>PackagePricing pricing1 = new PackagePricing();
+     pricing1.setMrp(2499.0);
+     pricing1.setOfferPrice(1099.0);
+     pricing1.setCurrency(&quot;INR&quot;);
+     pricing1.setDiscount(56.0);
+
+     PackagePricing pricing2 = new PackagePricing();
+     pricing2.setMrp(3499.0);
+     pricing2.setOfferPrice(2499.0);
+     pricing2.setCurrency(&quot;INR&quot;);
+     pricing2.setDiscount(29.0);
+
+     testPackage1 = new EmbeddedPolicyPackage();
+     testPackage1.setPackageId(&quot;PKG001&quot;);
+     testPackage1.setName(&quot;Silver Plan - General Checkup&quot;);
+     testPackage1.setDescription(&quot;Annual checkup with CBC, ECG &amp; routine tests&quot;);
+     testPackage1.setTestsIncluded(Arrays.asList(&quot;CBC&quot;, &quot;Blood Sugar&quot;, &quot;ECG&quot;, &quot;X-Ray Chest&quot;));
+     testPackage1.setPricing(pricing1);
+     testPackage1.setFeatures(Arrays.asList(&quot;Fasting: 10-12 Hours&quot;, &quot;Home Sample: Available&quot;, &quot;Reports in 24-48 Hours&quot;));
+     testPackage1.setIsActive(true);
+     testPackage1.setCreatedAt(LocalDateTime.parse(&quot;2025-01-01T10:00:00&quot;));
+     testPackage1.setUpdatedAt(LocalDateTime.parse(&quot;2025-01-01T10:00:00&quot;));
+     testPackage1.setEligibility(&quot;&lt;2yrs&quot;);
+
+     testPackage2 = new EmbeddedPolicyPackage();
+     testPackage2.setPackageId(&quot;PKG002&quot;);
+     testPackage2.setName(&quot;Silver Plan - Advanced Screening&quot;);
+     testPackage2.setDescription(&quot;Comprehensive health screening package&quot;);
+     testPackage2.setTestsIncluded(Arrays.asList(&quot;Liver Function&quot;, &quot;Kidney Function&quot;, &quot;Lipid Profile&quot;));
+     testPackage2.setPricing(pricing2);
+     testPackage2.setIsActive(true);
+     testPackage2.setCreatedAt(LocalDateTime.parse(&quot;2025-01-01T10:00:00&quot;));
+     testPackage2.setUpdatedAt(LocalDateTime.parse(&quot;2025-01-01T10:00:00&quot;));
+     testPackage2.setEligibility(&quot;2-4yrs&quot;);
+
+     Coverage coverage = new Coverage();
+     coverage.setAmount(100000);
+     coverage.setCurrency(&quot;INR&quot;);
+
+     testPolicy = new Policy();
+     testPolicy.setId(&quot;POL10045TN&quot;);
+     testPolicy.setName(&quot;Silver Health Plan&quot;);
+     testPolicy.setDescription(&quot;Comprehensive corporate health policy for mid-level employees.&quot;);
+     testPolicy.setCoverage(coverage);
+     testPolicy.setPackages(Arrays.asList(testPackage1, testPackage2));
+     testPolicy.setValidFrom(LocalDate.parse(&quot;2025-01-01&quot;));
+     testPolicy.setValidTo(LocalDate.parse(&quot;2025-12-31&quot;));
+     testPolicy.setStatus(&quot;approved&quot;);
+     testPolicy.setCreatedAt(LocalDateTime.parse(&quot;2025-01-01T08:00:00&quot;));
+     testPolicy.setUpdatedAt(LocalDateTime.parse(&quot;2025-01-01T08:00:00&quot;));
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfokXLeEfC2SqGceb3MGw" name="testGetPolicyById_Found" specification="_nl2CwnLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPolicyById(&quot;POL10045TN&quot;)).thenReturn(Optional.of(testPolicy));
+
+     mockMvc.perform(get(&quot;/policy/POL10045TN&quot;))
+             .andExpect(status().isOk())
+             .andExpect(jsonPath(&quot;$.id&quot;).value(&quot;POL10045TN&quot;))
+             .andExpect(jsonPath(&quot;$.name&quot;).value(&quot;Silver Health Plan&quot;))
+             .andExpect(jsonPath(&quot;$.description&quot;).value(&quot;Comprehensive corporate health policy for mid-level employees.&quot;))
+             .andExpect(jsonPath(&quot;$.coverage.amount&quot;).value(100000))
+             .andExpect(jsonPath(&quot;$.packages.length()&quot;).value(2));
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfoknLeEfC2SqGceb3MGw" name="testGetPolicyById_NotFound" specification="_nl2CxXLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPolicyById(&quot;INVALID_ID&quot;)).thenReturn(Optional.empty());
+
+     mockMvc.perform(get(&quot;/policy/INVALID_ID&quot;))
+             .andExpect(status().isBadRequest());
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfok3LeEfC2SqGceb3MGw" name="testFetchAllPolicies_Found" specification="_nl2p0XLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getAllPolicies()).thenReturn(Arrays.asList(testPolicy));
+
+     mockMvc.perform(get(&quot;/policy&quot;))
+             .andExpect(status().isOk())
+             .andExpect(jsonPath(&quot;$[0].id&quot;).value(&quot;POL10045TN&quot;))
+             .andExpect(jsonPath(&quot;$[0].name&quot;).value(&quot;Silver Health Plan&quot;))
+             .andExpect(jsonPath(&quot;$[0].packages.length()&quot;).value(2));
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfolHLeEfC2SqGceb3MGw" name="testFetchAllPolicies_NotFound" specification="_nl2p1HLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getAllPolicies()).thenReturn(Collections.emptyList());
+
+     mockMvc.perform(get(&quot;/policy&quot;))
+             .andExpect(status().isBadRequest());
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfolXLeEfC2SqGceb3MGw" name="testGetPackagesByEligibility_MatchFound" specification="_nl2p13LeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPackagesByEligibility(&quot;POL10045TN&quot;, &quot;&lt;2yrs&quot;))
+             .thenReturn(Arrays.asList(testPackage1));
+
+     mockMvc.perform(get(&quot;/policy/POL10045TN/packages?eligibility=&lt;2yrs&quot;))
+             .andExpect(status().isOk())
+             .andExpect(jsonPath(&quot;$[0].packageId&quot;).value(&quot;PKG001&quot;))
+             .andExpect(jsonPath(&quot;$[0].eligibility&quot;).value(&quot;&lt;2yrs&quot;));
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfolnLeEfC2SqGceb3MGw" name="testGetPackagesByEligibility_NoMatch" specification="_nl2p2nLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPackagesByEligibility(&quot;POL10045TN&quot;, &quot;invalid&quot;))
+             .thenReturn(Collections.emptyList());
+
+     mockMvc.perform(get(&quot;/policy/POL10045TN/packages?eligibility=invalid&quot;))
+             .andExpect(status().isNotFound());
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfol3LeEfC2SqGceb3MGw" name="testGetPackagesByEligible_MatchFound" specification="_nl2p3XLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPackagesByEligible(&quot;2-4yrs&quot;))
+             .thenReturn(Arrays.asList(testPackage2));
+
+     mockMvc.perform(get(&quot;/policy/packages/2-4yrs&quot;))
+             .andExpect(status().isOk())
+             .andExpect(jsonPath(&quot;$[0].packageId&quot;).value(&quot;PKG002&quot;))
+             .andExpect(jsonPath(&quot;$[0].eligibility&quot;).value(&quot;2-4yrs&quot;));
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfomHLeEfC2SqGceb3MGw" name="testGetPackagesByEligible_NoMatch" specification="_nl2p4HLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPackagesByEligible(&quot;invalid&quot;))
+             .thenReturn(Collections.emptyList());
+
+     mockMvc.perform(get(&quot;/policy/packages/invalid&quot;))
+             .andExpect(status().isNotFound());
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfomXLeEfC2SqGceb3MGw" name="testGetPolicyByPackageId_Found" specification="_nl3Q4nLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPolicyByPackageId(&quot;PKG001&quot;))
+             .thenReturn(testPolicy);
+
+     mockMvc.perform(get(&quot;/policy/package/PKG001&quot;))
+             .andExpect(status().isOk())
+             .andExpect(jsonPath(&quot;$.id&quot;).value(&quot;POL10045TN&quot;))
+             .andExpect(jsonPath(&quot;$.name&quot;).value(&quot;Silver Health Plan&quot;));
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfomnLeEfC2SqGceb3MGw" name="testGetPolicyByPackageId_NotFound" specification="_nl3Q5XLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPolicyByPackageId(&quot;INVALID_PKG&quot;))
+             .thenReturn(null);
+
+     mockMvc.perform(get(&quot;/policy/package/INVALID_PKG&quot;))
+             .andExpect(status().isNotFound());
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfom3LeEfC2SqGceb3MGw" name="testGetPackageByPolicyId_Found" specification="_nl3Q6HLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPackageByPolicyId(&quot;PKG001&quot;, &quot;POL10045TN&quot;))
+             .thenReturn(testPackage1);
+
+     mockMvc.perform(get(&quot;/policy/POL10045TN/package/PKG001&quot;))
+             .andExpect(status().isOk())
+             .andExpect(jsonPath(&quot;$.packageId&quot;).value(&quot;PKG001&quot;))
+             .andExpect(jsonPath(&quot;$.name&quot;).value(&quot;Silver Plan - General Checkup&quot;));
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfonHLeEfC2SqGceb3MGw" name="testGetPackageByPolicyId_NotFound" specification="_nl3Q63LeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPackageByPolicyId(&quot;INVALID_PKG&quot;, &quot;POL10045TN&quot;))
+             .thenReturn(null);
+
+     mockMvc.perform(get(&quot;/policy/POL10045TN/package/INVALID_PKG&quot;))
+             .andExpect(status().isNotFound());
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfonXLeEfC2SqGceb3MGw" name="testGetPackageById_Found" specification="_nl3Q7nLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPackageById(&quot;PKG001&quot;))
+             .thenReturn(testPackage1);
+
+     mockMvc.perform(get(&quot;/policy/package/PKG001/details&quot;))
+             .andExpect(status().isOk())
+             .andExpect(jsonPath(&quot;$.packageId&quot;).value(&quot;PKG001&quot;))
+             .andExpect(jsonPath(&quot;$.name&quot;).value(&quot;Silver Plan - General Checkup&quot;));
+ </body>
+            </ownedBehavior>
+            <ownedBehavior xmi:type="uml:OpaqueBehavior" xmi:id="_nnfonnLeEfC2SqGceb3MGw" name="testGetPackageById_NotFound" specification="_nl3Q8XLeEfC2SqGceb3MGw">
+              <language>java</language>
+              <body>when(policyService.getPackageById(&quot;INVALID_PKG&quot;))
+             .thenReturn(null);
+
+     mockMvc.perform(get(&quot;/policy/package/INVALID_PKG/details&quot;))
+             .andExpect(status().isNotFound());
+ </body>
+            </ownedBehavior>
+            <ownedOperation xmi:id="_nl1bsHLeEfC2SqGceb3MGw" name="setUp" visibility="package" method="_nnfokHLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl2CwnLeEfC2SqGceb3MGw" name="testGetPolicyById_Found" visibility="package" method="_nnfokXLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl2CxXLeEfC2SqGceb3MGw" name="testGetPolicyById_NotFound" visibility="package" method="_nnfoknLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl2p0XLeEfC2SqGceb3MGw" name="testFetchAllPolicies_Found" visibility="package" method="_nnfok3LeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl2p1HLeEfC2SqGceb3MGw" name="testFetchAllPolicies_NotFound" visibility="package" method="_nnfolHLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl2p13LeEfC2SqGceb3MGw" name="testGetPackagesByEligibility_MatchFound" visibility="package" method="_nnfolXLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl2p2nLeEfC2SqGceb3MGw" name="testGetPackagesByEligibility_NoMatch" visibility="package" method="_nnfolnLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl2p3XLeEfC2SqGceb3MGw" name="testGetPackagesByEligible_MatchFound" visibility="package" method="_nnfol3LeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl2p4HLeEfC2SqGceb3MGw" name="testGetPackagesByEligible_NoMatch" visibility="package" method="_nnfomHLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl3Q4nLeEfC2SqGceb3MGw" name="testGetPolicyByPackageId_Found" visibility="package" method="_nnfomXLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl3Q5XLeEfC2SqGceb3MGw" name="testGetPolicyByPackageId_NotFound" visibility="package" method="_nnfomnLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl3Q6HLeEfC2SqGceb3MGw" name="testGetPackageByPolicyId_Found" visibility="package" method="_nnfom3LeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl3Q63LeEfC2SqGceb3MGw" name="testGetPackageByPolicyId_NotFound" visibility="package" method="_nnfonHLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl3Q7nLeEfC2SqGceb3MGw" name="testGetPackageById_Found" visibility="package" method="_nnfonXLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+            <ownedOperation xmi:id="_nl3Q8XLeEfC2SqGceb3MGw" name="testGetPackageById_NotFound" visibility="package" method="_nnfonnLeEfC2SqGceb3MGw" raisedException="_nnZh8HLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnir4XLeEfC2SqGceb3MGw" name="" memberEnd="_nnir4nLeEfC2SqGceb3MGw _nndzYHLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnir4nLeEfC2SqGceb3MGw" name="" type="_nl0NnHLeEfC2SqGceb3MGw" association="_nnir4XLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnir5HLeEfC2SqGceb3MGw" name="" memberEnd="_nnir5XLeEfC2SqGceb3MGw _nndzY3LeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnir5XLeEfC2SqGceb3MGw" name="" type="_nl0NnHLeEfC2SqGceb3MGw" association="_nnir5HLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnir53LeEfC2SqGceb3MGw" name="" memberEnd="_nnir6HLeEfC2SqGceb3MGw _nndzZnLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnir6HLeEfC2SqGceb3MGw" name="" type="_nl0NnHLeEfC2SqGceb3MGw" association="_nnir53LeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnir6nLeEfC2SqGceb3MGw" name="" memberEnd="_nnir63LeEfC2SqGceb3MGw _nndzZ3LeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnir63LeEfC2SqGceb3MGw" name="" type="_nl0NnHLeEfC2SqGceb3MGw" association="_nnir6nLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+          <packagedElement xmi:type="uml:Association" xmi:id="_nnir7XLeEfC2SqGceb3MGw" name="" memberEnd="_nnir7nLeEfC2SqGceb3MGw _nndzaHLeEfC2SqGceb3MGw">
+            <ownedEnd xmi:id="_nnir7nLeEfC2SqGceb3MGw" name="" type="_nl0NnHLeEfC2SqGceb3MGw" association="_nnir7XLeEfC2SqGceb3MGw"/>
+          </packagedElement>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <profileApplication xmi:id="_nfgKM3LeEfC2SqGceb3MGw">
+      <eAnnotations xmi:id="_nfgxQHLeEfC2SqGceb3MGw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile-Annotation_2-UMLLabProfile"/>
+      </eAnnotations>
+      <appliedProfile href="pathmap://UMLLAB_PROFILES/UMLLab.profile.uml#UMLLabProfile"/>
+    </profileApplication>
+  </uml:Model>
+  <UMLLabProfile:TargetLanguage xmi:id="_nfgxQXLeEfC2SqGceb3MGw" base_Package="_nYIW4HLeEfC2SqGceb3MGw">
+    <languageName>java</languageName>
+  </UMLLabProfile:TargetLanguage>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nlrDoHLeEfC2SqGceb3MGw" base_Element="_nlqckHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nlrDo3LeEfC2SqGceb3MGw" base_Element="_nlrDoXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nlrDpXLeEfC2SqGceb3MGw" base_Element="_nlqckHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlrqsHLeEfC2SqGceb3MGw" name="SpringBootApplication">
+      <annotationParameters xmi:id="_nlrqsXLeEfC2SqGceb3MGw" name="exclude">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nnfon3LeEfC2SqGceb3MGw" value="DataSourceAutoConfiguration.class"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_nlrqsnLeEfC2SqGceb3MGw" name="EnableDiscoveryClient"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nlrqtHLeEfC2SqGceb3MGw" base_Element="_nlrqs3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Generics xmi:id="_nlsRwHLeEfC2SqGceb3MGw" genericsValue="Policy" base_Element="_nlrqtXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nlsRwXLeEfC2SqGceb3MGw" base_Element="_nlrqtnLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlsRwnLeEfC2SqGceb3MGw" name="PathVariable">
+      <annotationParameters xmi:id="_nlsRw3LeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPonLeEfC2SqGceb3MGw" value="&quot;policyId&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nlsRxHLeEfC2SqGceb3MGw" base_Element="_nlrqtXLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlsRxXLeEfC2SqGceb3MGw" name="GetMapping">
+      <annotationParameters xmi:id="_nlsRxnLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPoXLeEfC2SqGceb3MGw" value="&quot;/{policyId}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nlsRyHLeEfC2SqGceb3MGw" genericsValue="List&lt;Policy>" base_Element="_nlsRx3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nlsRyXLeEfC2SqGceb3MGw" base_Element="_nlsRx3LeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlsRynLeEfC2SqGceb3MGw" name="GetMapping"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nls403LeEfC2SqGceb3MGw" genericsValue="List&lt;Policy.EmbeddedPolicyPackage>" base_Element="_nls40HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nls41HLeEfC2SqGceb3MGw" base_Element="_nls40XLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nls41XLeEfC2SqGceb3MGw" name="PathVariable"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nls41nLeEfC2SqGceb3MGw" base_Element="_nls40nLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nls413LeEfC2SqGceb3MGw" name="RequestParam"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nls42HLeEfC2SqGceb3MGw" base_Element="_nls40HLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nls42XLeEfC2SqGceb3MGw" name="GetMapping">
+      <annotationParameters xmi:id="_nls42nLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPo3LeEfC2SqGceb3MGw" value="&quot;/{policyId}/packages&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nls43XLeEfC2SqGceb3MGw" genericsValue="List&lt;Policy.EmbeddedPolicyPackage>" base_Element="_nls423LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nls43nLeEfC2SqGceb3MGw" base_Element="_nls43HLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nls433LeEfC2SqGceb3MGw" name="PathVariable">
+      <annotationParameters xmi:id="_nls44HLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPpXLeEfC2SqGceb3MGw" value="&quot;eligibility&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nls44XLeEfC2SqGceb3MGw" base_Element="_nls423LeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nls44nLeEfC2SqGceb3MGw" name="GetMapping">
+      <annotationParameters xmi:id="_nls443LeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPpHLeEfC2SqGceb3MGw" value="&quot;/packages/{eligibility}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nltf4nLeEfC2SqGceb3MGw" genericsValue="Policy" base_Element="_nltf4HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nltf43LeEfC2SqGceb3MGw" base_Element="_nltf4XLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nltf5HLeEfC2SqGceb3MGw" name="PathVariable">
+      <annotationParameters xmi:id="_nltf5XLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPp3LeEfC2SqGceb3MGw" value="&quot;packageId&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nltf5nLeEfC2SqGceb3MGw" base_Element="_nltf4HLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nltf53LeEfC2SqGceb3MGw" name="GetMapping">
+      <annotationParameters xmi:id="_nltf6HLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPpnLeEfC2SqGceb3MGw" value="&quot;/package/{packageId}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nltf7HLeEfC2SqGceb3MGw" genericsValue="EmbeddedPolicyPackage" base_Element="_nltf6XLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nltf7XLeEfC2SqGceb3MGw" base_Element="_nltf6nLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nltf7nLeEfC2SqGceb3MGw" name="PathVariable">
+      <annotationParameters xmi:id="_nltf73LeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPqXLeEfC2SqGceb3MGw" value="&quot;packageId&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nltf8HLeEfC2SqGceb3MGw" base_Element="_nltf63LeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nltf8XLeEfC2SqGceb3MGw" name="PathVariable">
+      <annotationParameters xmi:id="_nltf8nLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPqnLeEfC2SqGceb3MGw" value="&quot;policyId&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nltf83LeEfC2SqGceb3MGw" base_Element="_nltf6XLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nltf9HLeEfC2SqGceb3MGw" name="GetMapping">
+      <annotationParameters xmi:id="_nltf9XLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPqHLeEfC2SqGceb3MGw" value="&quot;/{policyId}/package/{packageId}&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Generics xmi:id="_nluG8nLeEfC2SqGceb3MGw" genericsValue="EmbeddedPolicyPackage" base_Element="_nluG8HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nluG83LeEfC2SqGceb3MGw" base_Element="_nluG8XLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nluG9HLeEfC2SqGceb3MGw" name="PathVariable">
+      <annotationParameters xmi:id="_nluG9XLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPrHLeEfC2SqGceb3MGw" value="&quot;packageId&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nluG9nLeEfC2SqGceb3MGw" base_Element="_nluG8HLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nluG93LeEfC2SqGceb3MGw" name="GetMapping">
+      <annotationParameters xmi:id="_nluG-HLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPq3LeEfC2SqGceb3MGw" value="&quot;/package/{packageId}/details&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nluG-XLeEfC2SqGceb3MGw" base_Element="_nlrqs3LeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nluG-nLeEfC2SqGceb3MGw" name="RestController"/>
+    <annotations xmi:id="_nluG-3LeEfC2SqGceb3MGw" name="RequestMapping">
+      <annotationParameters xmi:id="_nluG_HLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPoHLeEfC2SqGceb3MGw" value="&quot;/policy&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nluuAXLeEfC2SqGceb3MGw" base_Element="_nluuAHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nlvVE3LeEfC2SqGceb3MGw" base_Element="_nlvVEHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlvVFHLeEfC2SqGceb3MGw" name="Data"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nlv8IHLeEfC2SqGceb3MGw" base_Element="_nlvVGHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlv8IXLeEfC2SqGceb3MGw" name="Data"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nlv8InLeEfC2SqGceb3MGw" base_Element="_nlvVFXLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlv8I3LeEfC2SqGceb3MGw" name="Data"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nlwjMHLeEfC2SqGceb3MGw" base_Element="_nluuAHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlwjMXLeEfC2SqGceb3MGw" name="Data"/>
+    <annotations xmi:id="_nlwjMnLeEfC2SqGceb3MGw" name="Document">
+      <annotationParameters xmi:id="_nlwjM3LeEfC2SqGceb3MGw" name="collection" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPrXLeEfC2SqGceb3MGw" value="&quot;Policy&quot;"/>
+      </annotationParameters>
+    </annotations>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nlxxUXLeEfC2SqGceb3MGw" base_Element="_nlxxUHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nlxxUnLeEfC2SqGceb3MGw" base_Element="_nlxxUHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nlxxU3LeEfC2SqGceb3MGw" name="Repository"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nly_cHLeEfC2SqGceb3MGw" base_Element="_nlxxVHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nlzmg3LeEfC2SqGceb3MGw" base_Element="_nlzmgHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Generics xmi:id="_nlzmhnLeEfC2SqGceb3MGw" genericsValue="Policy" base_Element="_nlzmhHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nlzmh3LeEfC2SqGceb3MGw" base_Element="_nlzmhHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nlzmjXLeEfC2SqGceb3MGw" base_Element="_nlzmiHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nlzmknLeEfC2SqGceb3MGw" base_Element="_nlzmjnLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nl0NknLeEfC2SqGceb3MGw" base_Element="_nl0NkHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nl0NlnLeEfC2SqGceb3MGw" base_Element="_nl0Nk3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:StyledElement xmi:id="_nl0NmXLeEfC2SqGceb3MGw" base_Element="_nl0Nl3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nl0NmnLeEfC2SqGceb3MGw" base_Element="_nlxxVHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl0Nm3LeEfC2SqGceb3MGw" name="Service"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:LegacyStyledElement xmi:id="_nl00o3LeEfC2SqGceb3MGw" base_Element="_nl0NnHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nl2CwHLeEfC2SqGceb3MGw" base_Element="_nl1bsHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl2CwXLeEfC2SqGceb3MGw" name="BeforeEach"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl2Cw3LeEfC2SqGceb3MGw" base_Element="_nl2CwnLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl2CxHLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl2CxnLeEfC2SqGceb3MGw" base_Element="_nl2CxXLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl2p0HLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl2p0nLeEfC2SqGceb3MGw" base_Element="_nl2p0XLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl2p03LeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl2p1XLeEfC2SqGceb3MGw" base_Element="_nl2p1HLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl2p1nLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl2p2HLeEfC2SqGceb3MGw" base_Element="_nl2p13LeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl2p2XLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl2p23LeEfC2SqGceb3MGw" base_Element="_nl2p2nLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl2p3HLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl2p3nLeEfC2SqGceb3MGw" base_Element="_nl2p3XLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl2p33LeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl3Q4HLeEfC2SqGceb3MGw" base_Element="_nl2p4HLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl3Q4XLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl3Q43LeEfC2SqGceb3MGw" base_Element="_nl3Q4nLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl3Q5HLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl3Q5nLeEfC2SqGceb3MGw" base_Element="_nl3Q5XLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl3Q53LeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl3Q6XLeEfC2SqGceb3MGw" base_Element="_nl3Q6HLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl3Q6nLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl3Q7HLeEfC2SqGceb3MGw" base_Element="_nl3Q63LeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl3Q7XLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl3Q73LeEfC2SqGceb3MGw" base_Element="_nl3Q7nLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl3Q8HLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl338HLeEfC2SqGceb3MGw" base_Element="_nl3Q8XLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl338XLeEfC2SqGceb3MGw" name="Test"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nl338nLeEfC2SqGceb3MGw" base_Element="_nl0NnHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nl3383LeEfC2SqGceb3MGw" name="RunWith">
+      <annotationParameters xmi:id="_nl339HLeEfC2SqGceb3MGw" skipName="true" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPrnLeEfC2SqGceb3MGw" value="SpringRunner.class"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_nl339XLeEfC2SqGceb3MGw" name="SpringBootTest">
+      <annotationParameters xmi:id="_nl339nLeEfC2SqGceb3MGw" name="classes" skipArray="true">
+        <valueSpecifications xmi:type="uml:LiteralString" xmi:id="_nngPr3LeEfC2SqGceb3MGw" value="training.iqgateway.PoliciesApplication.class"/>
+      </annotationParameters>
+    </annotations>
+    <annotations xmi:id="_nl3393LeEfC2SqGceb3MGw" name="AutoConfigureMockMvc"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_nnMtoHLeEfC2SqGceb3MGw" base_Element="_nnMGkHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnNUsHLeEfC2SqGceb3MGw" base_Element="_nnMtoXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnNUsnLeEfC2SqGceb3MGw" base_Element="_nnNUsXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnN7wHLeEfC2SqGceb3MGw" base_Element="_nnNUs3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnN7wnLeEfC2SqGceb3MGw" base_Element="_nnN7wXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnN7xHLeEfC2SqGceb3MGw" base_Element="_nnN7w3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnN7xnLeEfC2SqGceb3MGw" base_Element="_nnN7xXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnN7yHLeEfC2SqGceb3MGw" base_Element="_nnN7x3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnOi0HLeEfC2SqGceb3MGw" base_Element="_nnN7yXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnOi0nLeEfC2SqGceb3MGw" base_Element="_nnOi0XLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnOi1HLeEfC2SqGceb3MGw" base_Element="_nnOi03LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnOi1nLeEfC2SqGceb3MGw" base_Element="_nnOi1XLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnOi2HLeEfC2SqGceb3MGw" base_Element="_nnOi13LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnOi2nLeEfC2SqGceb3MGw" base_Element="_nnOi2XLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnPJ4XLeEfC2SqGceb3MGw" base_Element="_nnPJ4HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnPw8XLeEfC2SqGceb3MGw" base_Element="_nnPw8HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnPw83LeEfC2SqGceb3MGw" base_Element="_nnPw8nLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnQYAXLeEfC2SqGceb3MGw" base_Element="_nnQYAHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnQYA3LeEfC2SqGceb3MGw" base_Element="_nnQYAnLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnS0QHLeEfC2SqGceb3MGw" base_Element="_nnSNMHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnS0QnLeEfC2SqGceb3MGw" base_Element="_nnS0QXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnTbUXLeEfC2SqGceb3MGw" base_Element="_nnTbUHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnTbU3LeEfC2SqGceb3MGw" base_Element="_nnTbUnLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUCYHLeEfC2SqGceb3MGw" base_Element="_nnTbV3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUCYnLeEfC2SqGceb3MGw" base_Element="_nnUCYXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUCZHLeEfC2SqGceb3MGw" base_Element="_nnUCY3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUCZnLeEfC2SqGceb3MGw" base_Element="_nnUCZXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUCaHLeEfC2SqGceb3MGw" base_Element="_nnUCZ3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUCanLeEfC2SqGceb3MGw" base_Element="_nnUCaXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUCbHLeEfC2SqGceb3MGw" base_Element="_nnUCa3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUpcXLeEfC2SqGceb3MGw" base_Element="_nnUpcHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUpc3LeEfC2SqGceb3MGw" base_Element="_nnUpcnLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUpdXLeEfC2SqGceb3MGw" base_Element="_nnUpdHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUpd3LeEfC2SqGceb3MGw" base_Element="_nnUpdnLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUpeXLeEfC2SqGceb3MGw" base_Element="_nnUpeHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnUpe3LeEfC2SqGceb3MGw" base_Element="_nnUpenLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnVQgHLeEfC2SqGceb3MGw" base_Element="_nnUpfHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnVQgnLeEfC2SqGceb3MGw" base_Element="_nnVQgXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnVQhHLeEfC2SqGceb3MGw" base_Element="_nnVQg3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnVQhnLeEfC2SqGceb3MGw" base_Element="_nnVQhXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnYT0HLeEfC2SqGceb3MGw" base_Element="_nnXswnLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Generics xmi:id="_nnY64XLeEfC2SqGceb3MGw" genericsValue="Policy, String" base_Element="_nnY64HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnZh8XLeEfC2SqGceb3MGw" base_Element="_nnZh8HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Annotations xmi:id="_nnawEHLeEfC2SqGceb3MGw" base_Element="_nnaJAHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nnawEXLeEfC2SqGceb3MGw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nnawE3LeEfC2SqGceb3MGw" base_Element="_nnawEnLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nnawFHLeEfC2SqGceb3MGw" name="Id"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nndMVHLeEfC2SqGceb3MGw" base_Element="_nndMU3LeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nndMVXLeEfC2SqGceb3MGw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nndzYXLeEfC2SqGceb3MGw" base_Element="_nndzYHLeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nndzYnLeEfC2SqGceb3MGw" name="Autowired"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Annotations xmi:id="_nndzZHLeEfC2SqGceb3MGw" base_Element="_nndzY3LeEfC2SqGceb3MGw">
+    <annotations xmi:id="_nndzZXLeEfC2SqGceb3MGw" name="MockBean"/>
+  </UMLLabProfile:Annotations>
+  <UMLLabProfile:Reference xmi:id="_nnhdwnLeEfC2SqGceb3MGw" base_Element="_nnhdwHLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnhdxXLeEfC2SqGceb3MGw" base_Element="_nnhdw3LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnhdyHLeEfC2SqGceb3MGw" base_Element="_nnhdxnLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nniE0HLeEfC2SqGceb3MGw" base_Element="_nnhdyXLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nniE03LeEfC2SqGceb3MGw" base_Element="_nniE0XLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nniE1nLeEfC2SqGceb3MGw" base_Element="_nniE1HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nniE2XLeEfC2SqGceb3MGw" base_Element="_nniE13LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nniE3HLeEfC2SqGceb3MGw" base_Element="_nniE2nLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nniE33LeEfC2SqGceb3MGw" base_Element="_nniE3XLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nniE4nLeEfC2SqGceb3MGw" base_Element="_nniE4HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnir4HLeEfC2SqGceb3MGw" base_Element="_nniE43LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnir43LeEfC2SqGceb3MGw" base_Element="_nnir4XLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnir5nLeEfC2SqGceb3MGw" base_Element="_nnir5HLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnir6XLeEfC2SqGceb3MGw" base_Element="_nnir53LeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnir7HLeEfC2SqGceb3MGw" base_Element="_nnir6nLeEfC2SqGceb3MGw"/>
+  <UMLLabProfile:Reference xmi:id="_nnir73LeEfC2SqGceb3MGw" base_Element="_nnir7XLeEfC2SqGceb3MGw"/>
+</xmi:XMI>
